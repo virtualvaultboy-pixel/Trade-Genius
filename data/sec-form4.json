@@ -1,10 +1,456 @@
 {
-  "generated": "2026-11-30T14:50:54.011Z",
+  "generated": "2026-12-01T06:23:34.082Z",
   "source": "SEC EDGAR Form 4 RSS",
   "window_days": 7,
-  "count": 111,
-  "ticker_signals": {},
+  "count": 149,
+  "ticker_signals": {
+    "Alphabet": {
+      "count": 6,
+      "intensity": "high"
+    }
+  },
   "filings": [
+    {
+      "company": "ALTERITY THERAPEUTICS LTD",
+      "cik": "0001131343",
+      "filed_at": "2026-12-01T02:56:15.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1131343/000213020526000003/0002130205-26-000003-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Loop Industries, Inc.",
+      "cik": "0001504678",
+      "filed_at": "2026-12-01T02:55:04.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000006/0001733547-26-000006-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "ALTERITY THERAPEUTICS LTD",
+      "cik": "0001131343",
+      "filed_at": "2026-12-01T02:53:34.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1131343/000212788826000005/0002127888-26-000005-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "ALTERITY THERAPEUTICS LTD",
+      "cik": "0001131343",
+      "filed_at": "2026-12-01T02:49:42.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1131343/000212773726000005/0002127737-26-000005-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "ALTERITY THERAPEUTICS LTD",
+      "cik": "0001131343",
+      "filed_at": "2026-12-01T02:35:57.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1131343/000176457226000002/0001764572-26-000002-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "WILLAMETTE VALLEY VINEYARDS INC",
+      "cik": "0000838875",
+      "filed_at": "2026-12-01T02:35:21.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/838875/000119983526000422/0001199835-26-000422-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Centuri Holdings, Inc.",
+      "cik": "0001981599",
+      "filed_at": "2026-12-01T02:30:06.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000153949726003130/0001539497-26-003130-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Fold Holdings, Inc.",
+      "cik": "0001889123",
+      "filed_at": "2026-12-01T02:30:04.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1889123/000119312526482576/0001193125-26-482576-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "ALTERITY THERAPEUTICS LTD",
+      "cik": "0001131343",
+      "filed_at": "2026-12-01T02:26:20.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1131343/000212774426000003/0002127744-26-000003-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Medline Inc.",
+      "cik": "0002046386",
+      "filed_at": "2026-12-01T02:25:20.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046386/000119312526482575/0001193125-26-482575-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Alphabet Inc.",
+      "cik": "0001652044",
+      "filed_at": "2026-12-01T02:07:42.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482552/0001193125-26-482552-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": "Alphabet"
+    },
+    {
+      "company": "Alphabet Inc.",
+      "cik": "0001652044",
+      "filed_at": "2026-12-01T02:06:56.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482550/0001193125-26-482550-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": "Alphabet"
+    },
+    {
+      "company": "Alphabet Inc.",
+      "cik": "0001652044",
+      "filed_at": "2026-12-01T02:06:45.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482548/0001193125-26-482548-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": "Alphabet"
+    },
+    {
+      "company": "Alphabet Inc.",
+      "cik": "0001652044",
+      "filed_at": "2026-12-01T02:06:37.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482547/0001193125-26-482547-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": "Alphabet"
+    },
+    {
+      "company": "Alphabet Inc.",
+      "cik": "0001652044",
+      "filed_at": "2026-12-01T02:06:29.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/0001193125-26-482545-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": "Alphabet"
+    },
+    {
+      "company": "Alphabet Inc.",
+      "cik": "0001652044",
+      "filed_at": "2026-12-01T02:06:24.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482544/0001193125-26-482544-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": "Alphabet"
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T02:05:17.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000119312526482542/0001193125-26-482542-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "New Oriental Education &amp; Technology Group Inc.",
+      "cik": "0001372920",
+      "filed_at": "2026-12-01T02:04:15.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372920/000168621826000007/0001686218-26-000007-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Light &amp; Wonder, Inc.",
+      "cik": "0000750004",
+      "filed_at": "2026-12-01T02:00:02.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/750004/000095015726001304/0000950157-26-001304-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Light &amp; Wonder, Inc.",
+      "cik": "0000750004",
+      "filed_at": "2026-12-01T01:58:45.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/750004/000095015726001303/0000950157-26-001303-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T01:58:16.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000121465926014905/0001214659-26-014905-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Workhorse Group Inc.",
+      "cik": "0001425287",
+      "filed_at": "2026-12-01T01:57:59.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1425287/000209929226000004/0002099292-26-000004-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T01:57:17.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000121465926014904/0001214659-26-014904-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Workhorse Group Inc.",
+      "cik": "0001425287",
+      "filed_at": "2026-12-01T01:56:32.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T01:55:10.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000121465926014903/0001214659-26-014903-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Embecta Corp.",
+      "cik": "0001872789",
+      "filed_at": "2026-12-01T01:54:42.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872789/000094787126001074/0000947871-26-001074-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T01:51:46.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000121465926014902/0001214659-26-014902-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T01:50:56.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000121465926014901/0001214659-26-014901-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T01:50:27.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000121465926014900/0001214659-26-014900-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T01:50:10.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000121465926014899/0001214659-26-014899-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T01:49:35.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000121465926014898/0001214659-26-014898-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T01:49:00.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000121465926014897/0001214659-26-014897-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Embecta Corp.",
+      "cik": "0001872789",
+      "filed_at": "2026-12-01T01:48:40.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872789/000094787126001073/0000947871-26-001073-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T01:48:32.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000121465926014896/0001214659-26-014896-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "NOVAGOLD RESOURCES INC",
+      "cik": "0001173420",
+      "filed_at": "2026-12-01T01:47:51.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1173420/000121465926014895/0001214659-26-014895-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Embecta Corp.",
+      "cik": "0001872789",
+      "filed_at": "2026-12-01T01:46:33.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872789/000094787126001072/0000947871-26-001072-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Embecta Corp.",
+      "cik": "0001872789",
+      "filed_at": "2026-12-01T01:44:16.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872789/000094787126001071/0000947871-26-001071-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Embecta Corp.",
+      "cik": "0001872789",
+      "filed_at": "2026-12-01T01:41:14.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872789/000094787126001070/0000947871-26-001070-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Embecta Corp.",
+      "cik": "0001872789",
+      "filed_at": "2026-12-01T01:38:35.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872789/000094787126001069/0000947871-26-001069-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Janus International Group, Inc.",
+      "cik": "0001839839",
+      "filed_at": "2026-12-01T01:37:48.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000110465926132951/0001104659-26-132951-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "INNSUITES HOSPITALITY TRUST",
+      "cik": "0000082473",
+      "filed_at": "2026-12-01T01:27:02.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226054715/0001493152-26-054715-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Fulgent Genetics, Inc.",
+      "cik": "0001674930",
+      "filed_at": "2026-12-01T01:19:29.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674930/000119312526482501/0001193125-26-482501-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Fulgent Genetics, Inc.",
+      "cik": "0001674930",
+      "filed_at": "2026-12-01T01:19:15.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674930/000119312526482499/0001193125-26-482499-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Fulgent Genetics, Inc.",
+      "cik": "0001674930",
+      "filed_at": "2026-12-01T01:19:02.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674930/000119312526482498/0001193125-26-482498-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Fulgent Genetics, Inc.",
+      "cik": "0001674930",
+      "filed_at": "2026-12-01T01:18:53.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674930/000119312526482496/0001193125-26-482496-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Freedom Holding Corp.",
+      "cik": "0000924805",
+      "filed_at": "2026-12-01T01:09:35.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/924805/000092963826004453/0000929638-26-004453-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Matson, Inc.",
+      "cik": "0000003453",
+      "filed_at": "2026-12-01T01:08:34.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/3453/000122520826009226/0001225208-26-009226-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Wheels Up Experience Inc.",
+      "cik": "0001819516",
+      "filed_at": "2026-12-01T01:06:30.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819516/000110465926132949/0001104659-26-132949-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
+    {
+      "company": "Wheels Up Experience Inc.",
+      "cik": "0001819516",
+      "filed_at": "2026-12-01T01:05:22.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819516/000110465926132948/0001104659-26-132948-index.htm",
+      "isIssuer": true,
+      "isForm4": true,
+      "ticker": null
+    },
     {
       "company": "Sony Group Corp",
       "cik": "0000313838",
@@ -460,447 +906,6 @@
       "cik": "0000891166",
       "filed_at": "2026-11-27T22:47:28.000Z",
       "url": "https://www.sec.gov/Archives/edgar/data/891166/000128704026000016/0001287040-26-000016-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "STANDARD BIOTOOLS INC.",
-      "cik": "0001162194",
-      "filed_at": "2026-11-27T22:40:03.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1162194/000091957426008286/0000919574-26-008286-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "BETA Technologies, Inc.",
-      "cik": "0001784570",
-      "filed_at": "2026-11-27T22:36:04.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1784570/000119312526480448/0001193125-26-480448-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Post Holdings, Inc.",
-      "cik": "0001530950",
-      "filed_at": "2026-11-27T22:35:46.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1530950/000188237526000008/0001882375-26-000008-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "ELLSWORTH GROWTH &amp; INCOME FUND LTD",
-      "cik": "0000793040",
-      "filed_at": "2026-11-27T22:34:32.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/793040/000151028126000484/0001510281-26-000484-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Post Holdings, Inc.",
-      "cik": "0001530950",
-      "filed_at": "2026-11-27T22:33:07.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1530950/000155741326000009/0001557413-26-000009-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Aurora Innovation, Inc.",
-      "cik": "0001828108",
-      "filed_at": "2026-11-27T22:30:26.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1828108/000197894226000014/0001978942-26-000014-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Dolby Laboratories, Inc.",
-      "cik": "0001308547",
-      "filed_at": "2026-11-27T22:30:03.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1308547/000119312526480443/0001193125-26-480443-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Rocky Mountain Chocolate Factory, Inc.",
-      "cik": "0001616262",
-      "filed_at": "2026-11-27T22:26:45.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1616262/000120975026000006/0001209750-26-000006-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Kymera Therapeutics, Inc.",
-      "cik": "0001815442",
-      "filed_at": "2026-11-27T22:24:02.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1815442/000145161226000024/0001451612-26-000024-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Alarm.com Holdings, Inc.",
-      "cik": "0001459200",
-      "filed_at": "2026-11-27T22:23:20.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1459200/000119312526480358/0001193125-26-480358-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "PIMCO Dynamic Income Strategy Fund",
-      "cik": "0001756908",
-      "filed_at": "2026-11-27T22:21:52.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1756908/000151028126000483/0001510281-26-000483-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Klarna Group plc",
-      "cik": "0002003292",
-      "filed_at": "2026-11-27T22:18:20.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/2003292/000120104526000004/0001201045-26-000004-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Teamshares Inc",
-      "cik": "0002048951",
-      "filed_at": "2026-11-27T22:15:35.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/2048951/000162828026076111/0001628280-26-076111-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Firefly Aerospace Inc.",
-      "cik": "0001860160",
-      "filed_at": "2026-11-27T22:15:03.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1860160/000119312526480351/0001193125-26-480351-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "FAIR ISAAC CORP",
-      "cik": "0000814547",
-      "filed_at": "2026-11-27T22:15:01.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926014813/0001214659-26-014813-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "AMBEV S.A.",
-      "cik": "0001565025",
-      "filed_at": "2026-11-27T22:14:33.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1565025/000119312526480350/0001193125-26-480350-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Venu Holding Corp",
-      "cik": "0001770501",
-      "filed_at": "2026-11-27T22:13:33.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1770501/000149315226054519/0001493152-26-054519-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "ELTEK LTD",
-      "cik": "0001024672",
-      "filed_at": "2026-11-27T13:01:20.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1024672/000117891326005392/0001178913-26-005392-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Turbogen Ltd.",
-      "cik": "0002088375",
-      "filed_at": "2026-11-27T13:00:03.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/2088375/000121390026124326/0001213900-26-124326-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "PENSKE AUTOMOTIVE GROUP, INC.",
-      "cik": "0001019849",
-      "filed_at": "2026-11-27T12:16:13.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1019849/000162828026076036/0001628280-26-076036-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "VCI Global Ltd",
-      "cik": "0001930510",
-      "filed_at": "2026-11-27T12:11:06.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1930510/000121390026124324/0001213900-26-124324-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "VCI Global Ltd",
-      "cik": "0001930510",
-      "filed_at": "2026-11-27T12:07:55.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1930510/000121390026124322/0001213900-26-124322-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Agora, Inc.",
-      "cik": "0001802883",
-      "filed_at": "2026-11-27T11:44:55.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526479131/0001193125-26-479131-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "New Oriental Education &amp; Technology Group Inc.",
-      "cik": "0001372920",
-      "filed_at": "2026-11-27T11:17:48.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1372920/000168621826000006/0001686218-26-000006-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "ASP Isotopes Inc.",
-      "cik": "0001921865",
-      "filed_at": "2026-11-26T02:47:25.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007320/0001477932-26-007320-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Fold Holdings, Inc.",
-      "cik": "0001889123",
-      "filed_at": "2026-11-26T02:30:04.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1889123/000119312526478901/0001193125-26-478901-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "GRI Bio, Inc.",
-      "cik": "0001824293",
-      "filed_at": "2026-11-26T02:27:10.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1824293/000182255726000007/0001822557-26-000007-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "GRI Bio, Inc.",
-      "cik": "0001824293",
-      "filed_at": "2026-11-26T02:27:04.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1824293/000160245926000007/0001602459-26-000007-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "GRI Bio, Inc.",
-      "cik": "0001824293",
-      "filed_at": "2026-11-26T02:26:59.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1824293/000197113226000002/0001971132-26-000002-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "GRI Bio, Inc.",
-      "cik": "0001824293",
-      "filed_at": "2026-11-26T02:26:54.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1824293/000139827826000002/0001398278-26-000002-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "GRI Bio, Inc.",
-      "cik": "0001824293",
-      "filed_at": "2026-11-26T02:26:48.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1824293/000169896626000005/0001698966-26-000005-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "GRI Bio, Inc.",
-      "cik": "0001824293",
-      "filed_at": "2026-11-26T02:26:42.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1824293/000197142326000002/0001971423-26-000002-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "GRI Bio, Inc.",
-      "cik": "0001824293",
-      "filed_at": "2026-11-26T02:26:37.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1824293/000184406026000005/0001844060-26-000005-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Zscaler, Inc.",
-      "cik": "0001713683",
-      "filed_at": "2026-11-26T02:12:03.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000241/0001713683-26-000241-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "ADMA BIOLOGICS, INC.",
-      "cik": "0001368514",
-      "filed_at": "2026-11-26T02:00:11.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1368514/000114036126045780/0001140361-26-045780-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Hamilton Insurance Group, Ltd.",
-      "cik": "0001593275",
-      "filed_at": "2026-11-26T01:59:50.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1593275/000139439926000013/0001394399-26-000013-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Regencell Bioscience Holdings Ltd",
-      "cik": "0001829667",
-      "filed_at": "2026-11-26T01:17:46.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1829667/000121390026124264/0001213900-26-124264-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Ceribell, Inc.",
-      "cik": "0001861107",
-      "filed_at": "2026-11-26T01:07:26.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1861107/000119312526478835/0001193125-26-478835-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Ceribell, Inc.",
-      "cik": "0001861107",
-      "filed_at": "2026-11-26T01:06:29.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1861107/000119312526478833/0001193125-26-478833-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Ceribell, Inc.",
-      "cik": "0001861107",
-      "filed_at": "2026-11-26T01:05:32.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1861107/000119312526478831/0001193125-26-478831-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Serina Therapeutics, Inc.",
-      "cik": "0001708599",
-      "filed_at": "2026-11-26T01:05:14.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1708599/000132950526000009/0001329505-26-000009-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Ceribell, Inc.",
-      "cik": "0001861107",
-      "filed_at": "2026-11-26T01:04:45.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1861107/000119312526478829/0001193125-26-478829-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Ceribell, Inc.",
-      "cik": "0001861107",
-      "filed_at": "2026-11-26T01:03:51.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1861107/000119312526478827/0001193125-26-478827-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Adaptive Biotechnologies Corp",
-      "cik": "0001478320",
-      "filed_at": "2026-11-26T00:55:04.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1478320/000178064926000018/0001780649-26-000018-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Stark Novus Financial Inc.",
-      "cik": "0001759546",
-      "filed_at": "2026-11-26T00:46:08.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1759546/000149315226054317/0001493152-26-054317-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Virtuix Holdings Inc.",
-      "cik": "0001606242",
-      "filed_at": "2026-11-26T00:36:15.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1606242/000121390026124256/0001213900-26-124256-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "SiteOne Landscape Supply, Inc.",
-      "cik": "0001650729",
-      "filed_at": "2026-11-26T00:30:06.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1650729/000110465926132210/0001104659-26-132210-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "PIPER SANDLER COMPANIES",
-      "cik": "0001230245",
-      "filed_at": "2026-11-26T00:13:01.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1230245/000179688226000010/0001796882-26-000010-index.htm",
-      "isIssuer": true,
-      "isForm4": true,
-      "ticker": null
-    },
-    {
-      "company": "Morningstar, Inc.",
-      "cik": "0001289419",
-      "filed_at": "2026-11-26T00:11:10.000Z",
-      "url": "https://www.sec.gov/Archives/edgar/data/1289419/000132406926000059/0001324069-26-000059-index.htm",
       "isIssuer": true,
       "isForm4": true,
       "ticker": null
