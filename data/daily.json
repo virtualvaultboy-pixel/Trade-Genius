@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-03T21:24:52.016Z",
-  "date": "2026-12-03",
-  "title": "Rapport du 3 décembre 2026",
-  "summary": "Séance partagée : pas de direction nette du marché aujourd'hui.",
+  "generated": "2026-12-04T10:58:31.156Z",
+  "date": "2026-12-04",
+  "title": "Rapport du 4 décembre 2026",
+  "summary": "Plus de baisses que de hausses sur la journée, biais vendeur modéré.",
   "highlights": [
     "S&P 500 +0.06% · → stable",
     "Nasdaq +0.34% · ↗ légère hausse",
-    "CAC 40 +0.08% · → stable",
+    "CAC 40 +0.09% · → stable",
     "Dow -0.20% · → stable",
-    "BTC -8.31% · ↓ baissier survendu",
-    "ETH -0.24% · → stable"
+    "BTC -3.20% · ↓ baissier survendu",
+    "ETH -2.89% · ↓ baissier net"
   ],
   "items": [
     {
@@ -38,9 +38,9 @@
       "kind": "index",
       "symbol": "CAC 40",
       "name": "CAC 40",
-      "price": 8365.59,
-      "change": 0.07776153111765202,
-      "rsi": 49.8,
+      "price": 8373.1,
+      "change": 0.08977437802083092,
+      "rsi": 51,
       "verdict": "flat",
       "verdictLabel": "→ stable",
       "currency": "EUR"
@@ -60,9 +60,9 @@
       "kind": "crypto",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 53996.55708105953,
-      "change": -8.310222257128338,
-      "rsi": 24.7,
+      "price": 51194.350243695015,
+      "change": -3.1979086595352513,
+      "rsi": 25.2,
       "verdict": "oversold",
       "verdictLabel": "↓ baissier survendu",
       "currency": "USD"
@@ -71,11 +71,11 @@
       "kind": "crypto",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1641.4534977400706,
-      "change": -0.24074066592211907,
-      "rsi": 34.9,
-      "verdict": "flat",
-      "verdictLabel": "→ stable",
+      "price": 1567.7877310368863,
+      "change": -2.893164809371538,
+      "rsi": 41.8,
+      "verdict": "bear",
+      "verdictLabel": "↓ baissier net",
       "currency": "USD"
     }
   ]
