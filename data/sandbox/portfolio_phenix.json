@@ -6,7 +6,7 @@
   "icon": "🔥",
   "created_at": "2026-05-30T17:55:42.943Z",
   "capital_initial": 1000,
-  "cash": 698.3611255405262,
+  "cash": 721.3324680665738,
   "positions": [
     {
       "id": "pos-1795060852241-4fym",
@@ -39,7 +39,7 @@
       "closed_at": null,
       "pnl_eur": null,
       "current_price": 574.46,
-      "age_days": 10
+      "age_days": 11
     },
     {
       "id": "pos-1795233041517-bp55",
@@ -72,7 +72,7 @@
       "closed_at": null,
       "pnl_eur": null,
       "current_price": 28.32,
-      "age_days": 8,
+      "age_days": 9,
       "size_eur_added": 27.844511893985572
     },
     {
@@ -104,7 +104,9 @@
       "status": "open",
       "touched_tp1": false,
       "closed_at": null,
-      "pnl_eur": null
+      "pnl_eur": null,
+      "current_price": 1.0805,
+      "age_days": 1
     },
     {
       "id": "pos-1796335264461-35vl",
@@ -135,34 +137,36 @@
       "status": "open",
       "touched_tp1": false,
       "closed_at": null,
-      "pnl_eur": null
+      "pnl_eur": null,
+      "current_price": 1.294,
+      "age_days": 1
     },
     {
-      "id": "pos-1796335264461-c3fy",
-      "asset": "NZD/USD",
-      "kind": "forex",
+      "id": "pos-1796383701686-2nlb",
+      "asset": "Disney",
+      "kind": "action",
       "agent": "nova",
-      "type": "rebond-survente",
-      "entry": 0.5400151014328003,
-      "stop": 0.5377150629589204,
-      "tp1": 0.5430818193979735,
-      "tp2": 0.5446151783805602,
-      "initial_stop": 0.5377150629589204,
-      "high_since_entry": 0.5400151014328003,
-      "rr1": 1.33,
-      "rr2": 2,
-      "risk_pct": 0.004259211395713454,
-      "size_eur": 77.59568061561403,
-      "quality_score": 69,
+      "type": "doji-baissier",
+      "entry": 129.9499969482422,
+      "stop": 131.24195571899415,
+      "tp1": 126.04428200405071,
+      "tp2": 122.13856705985923,
+      "initial_stop": 131.24195571899415,
+      "high_since_entry": 129.9499969482422,
+      "rr1": 3.02,
+      "rr2": 6.05,
+      "risk_pct": 0.009941968457810242,
+      "size_eur": 54.29384168243029,
+      "quality_score": 90,
       "sizing_pct": 10,
       "trailing_after_tp1": true,
       "trailing_active": false,
       "pyramiding_pct": 50,
       "pyramided": false,
       "stacked": false,
-      "opened_at": "2026-12-03T22:01:04.461Z",
-      "opened_at_cycle": 134,
-      "opened_at_date": "2026-12-03",
+      "opened_at": "2026-12-04T11:28:21.686Z",
+      "opened_at_cycle": 135,
+      "opened_at_date": "2026-12-04",
       "status": "open",
       "touched_tp1": false,
       "closed_at": null,
@@ -6644,6 +6648,41 @@
       "age_days": 1,
       "closed_at_cycle": 134,
       "exit_price": 1.0823440707468088
+    },
+    {
+      "id": "pos-1796335264461-c3fy",
+      "asset": "NZD/USD",
+      "kind": "forex",
+      "agent": "nova",
+      "type": "rebond-survente",
+      "entry": 0.5400151014328003,
+      "stop": 0.5377150629589204,
+      "tp1": 0.5430818193979735,
+      "tp2": 0.5446151783805602,
+      "initial_stop": 0.5377150629589204,
+      "high_since_entry": 0.5400151014328003,
+      "rr1": 1.33,
+      "rr2": 2,
+      "risk_pct": 0.004259211395713454,
+      "size_eur": 77.59568061561403,
+      "quality_score": 69,
+      "sizing_pct": 10,
+      "trailing_after_tp1": true,
+      "trailing_active": false,
+      "pyramiding_pct": 50,
+      "pyramided": false,
+      "stacked": false,
+      "opened_at": "2026-12-03T22:01:04.461Z",
+      "opened_at_cycle": 134,
+      "opened_at_date": "2026-12-03",
+      "status": "loss",
+      "touched_tp1": false,
+      "closed_at": "2026-12-04T11:28:21.686Z",
+      "pnl_eur": -0.33049640713616485,
+      "current_price": 0.5373,
+      "age_days": 1,
+      "closed_at_cycle": 135,
+      "exit_price": 0.5377150629589204
     }
   ],
   "equity_history": [
@@ -7584,7 +7623,14 @@
       "equity": 1123.54,
       "cash": 698.36,
       "positions_count": 5
+    },
+    {
+      "date": "2026-12-04",
+      "cycle": 135,
+      "equity": 1122.84,
+      "cash": 721.33,
+      "positions_count": 5
     }
   ],
-  "last_cycle": "2026-12-03"
+  "last_cycle": "2026-12-04"
 }
