@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-05T03:28:50.807Z",
-  "date": "2026-12-05",
-  "title": "Rapport du 5 décembre 2026",
-  "summary": "Séance largement négative — tous les actifs majeurs reculent.",
+  "generated": "2026-12-06T03:05:54.400Z",
+  "date": "2026-12-06",
+  "title": "Rapport du 6 décembre 2026",
+  "summary": "Plus de baisses que de hausses sur la journée, biais vendeur modéré.",
   "highlights": [
     "S&P 500 -1.47% · ↘ légère baisse",
     "Nasdaq -2.37% · ↓ baissier net",
     "CAC 40 -0.22% · → stable",
     "Dow -0.77% · ↘ légère baisse",
-    "BTC -2.04% · ↓ baissier survendu",
-    "ETH -1.16% · ↘ légère baisse"
+    "BTC +1.42% · ↗ légère hausse",
+    "ETH +3.17% · ↑ haussier net"
   ],
   "items": [
     {
@@ -60,22 +60,22 @@
       "kind": "crypto",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 44440.340067619356,
-      "change": -2.0384651310704522,
-      "rsi": 12.3,
-      "verdict": "oversold",
-      "verdictLabel": "↓ baissier survendu",
+      "price": 43654.84093650511,
+      "change": 1.4229115872538702,
+      "rsi": 9.8,
+      "verdict": "bull-soft",
+      "verdictLabel": "↗ légère hausse",
       "currency": "USD"
     },
     {
       "kind": "crypto",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1395.85364134459,
-      "change": -1.1569235040841321,
-      "rsi": 16.2,
-      "verdict": "bear-soft",
-      "verdictLabel": "↘ légère baisse",
+      "price": 1370.6874993967724,
+      "change": 3.174628066041528,
+      "rsi": 14.6,
+      "verdict": "bull",
+      "verdictLabel": "↑ haussier net",
       "currency": "USD"
     }
   ]
