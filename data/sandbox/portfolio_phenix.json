@@ -6,7 +6,7 @@
   "icon": "🔥",
   "created_at": "2026-05-30T17:55:42.943Z",
   "capital_initial": 1000,
-  "cash": 720.830465541416,
+  "cash": 693.7024372683519,
   "positions": [
     {
       "id": "pos-1795060852241-4fym",
@@ -38,8 +38,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 576.28,
-      "age_days": 13
+      "current_price": 577.37,
+      "age_days": 14
     },
     {
       "id": "pos-1795233041517-bp55",
@@ -71,8 +71,8 @@
       "touched_tp1": true,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 28.92,
-      "age_days": 11,
+      "current_price": 28.73,
+      "age_days": 12,
       "size_eur_added": 27.844511893985572
     },
     {
@@ -105,8 +105,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 1.0867,
-      "age_days": 3
+      "current_price": 1.0864,
+      "age_days": 4
     },
     {
       "id": "pos-1796335264461-35vl",
@@ -119,7 +119,7 @@
       "tp1": 1.3038597420722553,
       "tp2": 1.3072475069568021,
       "initial_stop": 1.2920025649763414,
-      "high_since_entry": 1.2998,
+      "high_since_entry": 1.3014,
       "rr1": 1.33,
       "rr2": 2,
       "risk_pct": 0.0039177466494616075,
@@ -138,8 +138,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 1.2998,
-      "age_days": 3
+      "current_price": 1.3014,
+      "age_days": 4
     },
     {
       "id": "pos-1796443733806-jfvl",
@@ -148,31 +148,32 @@
       "agent": "nova",
       "type": "rebond-survente",
       "entry": 0.5380972623825073,
-      "stop": 0.5357194017449586,
+      "stop": 0.5380972623825073,
       "tp1": 0.5412677432325723,
       "tp2": 0.5428529836576048,
       "initial_stop": 0.5357194017449586,
-      "high_since_entry": 0.5407,
+      "high_since_entry": 0.542,
       "rr1": 1.33,
       "rr2": 2,
       "risk_pct": 0.004419016419114281,
-      "size_eur": 54.256056546128086,
+      "size_eur": 81.38408481919213,
       "quality_score": 63,
       "sizing_pct": 10,
       "trailing_after_tp1": true,
-      "trailing_active": false,
+      "trailing_active": true,
       "pyramiding_pct": 50,
-      "pyramided": false,
+      "pyramided": true,
       "stacked": false,
       "opened_at": "2026-12-05T04:08:53.806Z",
       "opened_at_cycle": 136,
       "opened_at_date": "2026-12-05",
       "status": "open",
-      "touched_tp1": false,
+      "touched_tp1": true,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 0.5407,
-      "age_days": 1
+      "current_price": 0.542,
+      "age_days": 2,
+      "size_eur_added": 27.128028273064043
     }
   ],
   "closed_trades": [
@@ -7681,7 +7682,14 @@
       "equity": 1125.58,
       "cash": 720.83,
       "positions_count": 5
+    },
+    {
+      "date": "2026-12-09",
+      "cycle": 138,
+      "equity": 1125.56,
+      "cash": 693.7,
+      "positions_count": 5
     }
   ],
-  "last_cycle": "2026-12-08"
+  "last_cycle": "2026-12-09"
 }
