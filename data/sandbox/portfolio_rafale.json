@@ -6,7 +6,7 @@
   "icon": "⚡",
   "created_at": "2026-05-30T17:55:42.945Z",
   "capital_initial": 1000,
-  "cash": 892.2558281464308,
+  "cash": 803.0302453317877,
   "positions": [
     {
       "id": "pos-1796234551990-eigo",
@@ -19,7 +19,7 @@
       "tp1": 134.89856514770057,
       "tp2": 139.79677692290244,
       "initial_stop": 126.66956936536141,
-      "high_since_entry": 133.07,
+      "high_since_entry": 133.17,
       "rr1": 0.91,
       "rr2": 2.05,
       "risk_pct": 0.03290904338662585,
@@ -38,8 +38,39 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 133.07,
-      "age_days": 5
+      "current_price": 133.17,
+      "age_days": 6
+    },
+    {
+      "id": "pos-1796900956184-d96n",
+      "asset": "Uber",
+      "kind": "action",
+      "agent": "kairo",
+      "type": "kairo-shortMomentum",
+      "entry": 61.56999969482422,
+      "stop": 63.78414198746729,
+      "tp1": 59.5571430651487,
+      "tp2": 57.0410722780543,
+      "initial_stop": 63.78414198746729,
+      "high_since_entry": 61.56999969482422,
+      "rr1": 0.91,
+      "rr2": 2.05,
+      "risk_pct": 0.03596138222539566,
+      "size_eur": 89.22558281464308,
+      "quality_score": 70,
+      "sizing_pct": 10,
+      "trailing_after_tp1": true,
+      "trailing_active": false,
+      "pyramiding_pct": 50,
+      "pyramided": false,
+      "stacked": false,
+      "opened_at": "2026-12-10T11:09:16.184Z",
+      "opened_at_cycle": 139,
+      "opened_at_date": "2026-12-10",
+      "status": "open",
+      "touched_tp1": false,
+      "closed_at": null,
+      "pnl_eur": null
     }
   ],
   "closed_trades": [
@@ -5197,7 +5228,14 @@
       "equity": 972.42,
       "cash": 892.26,
       "positions_count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "cycle": 139,
+      "equity": 972.48,
+      "cash": 803.03,
+      "positions_count": 2
     }
   ],
-  "last_cycle": "2026-12-09"
+  "last_cycle": "2026-12-10"
 }
