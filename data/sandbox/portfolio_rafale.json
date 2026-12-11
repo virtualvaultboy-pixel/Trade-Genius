@@ -6,7 +6,7 @@
   "icon": "⚡",
   "created_at": "2026-05-30T17:55:42.945Z",
   "capital_initial": 1000,
-  "cash": 803.0302453317877,
+  "cash": 889.0471528585497,
   "positions": [
     {
       "id": "pos-1796234551990-eigo",
@@ -38,39 +38,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 133.17,
-      "age_days": 6
-    },
-    {
-      "id": "pos-1796900956184-d96n",
-      "asset": "Uber",
-      "kind": "action",
-      "agent": "kairo",
-      "type": "kairo-shortMomentum",
-      "entry": 61.56999969482422,
-      "stop": 63.78414198746729,
-      "tp1": 59.5571430651487,
-      "tp2": 57.0410722780543,
-      "initial_stop": 63.78414198746729,
-      "high_since_entry": 61.56999969482422,
-      "rr1": 0.91,
-      "rr2": 2.05,
-      "risk_pct": 0.03596138222539566,
-      "size_eur": 89.22558281464308,
-      "quality_score": 70,
-      "sizing_pct": 10,
-      "trailing_after_tp1": true,
-      "trailing_active": false,
-      "pyramiding_pct": 50,
-      "pyramided": false,
-      "stacked": false,
-      "opened_at": "2026-12-10T11:09:16.184Z",
-      "opened_at_cycle": 139,
-      "opened_at_date": "2026-12-10",
-      "status": "open",
-      "touched_tp1": false,
-      "closed_at": null,
-      "pnl_eur": null
+      "current_price": 132.41,
+      "age_days": 7
     }
   ],
   "closed_trades": [
@@ -4260,6 +4229,41 @@
       "age_days": 3,
       "closed_at_cycle": 137,
       "exit_price": 4942.045617151555
+    },
+    {
+      "id": "pos-1796900956184-d96n",
+      "asset": "Uber",
+      "kind": "action",
+      "agent": "kairo",
+      "type": "kairo-shortMomentum",
+      "entry": 61.56999969482422,
+      "stop": 63.78414198746729,
+      "tp1": 59.5571430651487,
+      "tp2": 57.0410722780543,
+      "initial_stop": 63.78414198746729,
+      "high_since_entry": 61.56999969482422,
+      "rr1": 0.91,
+      "rr2": 2.05,
+      "risk_pct": 0.03596138222539566,
+      "size_eur": 89.22558281464308,
+      "quality_score": 70,
+      "sizing_pct": 10,
+      "trailing_after_tp1": true,
+      "trailing_active": false,
+      "pyramiding_pct": 50,
+      "pyramided": false,
+      "stacked": false,
+      "opened_at": "2026-12-10T11:09:16.184Z",
+      "opened_at_cycle": 139,
+      "opened_at_date": "2026-12-10",
+      "status": "loss",
+      "touched_tp1": false,
+      "closed_at": "2026-12-11T11:57:14.549Z",
+      "pnl_eur": -3.208675287881074,
+      "current_price": 60.55,
+      "age_days": 1,
+      "closed_at_cycle": 140,
+      "exit_price": 63.78414198746729
     }
   ],
   "equity_history": [
@@ -5235,7 +5239,14 @@
       "equity": 972.48,
       "cash": 803.03,
       "positions_count": 2
+    },
+    {
+      "date": "2026-12-11",
+      "cycle": 140,
+      "equity": 968.81,
+      "cash": 889.05,
+      "positions_count": 1
     }
   ],
-  "last_cycle": "2026-12-10"
+  "last_cycle": "2026-12-11"
 }
