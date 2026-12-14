@@ -1,10 +1,62 @@
 {
-  "generated": "2026-12-06T23:59:22.166Z",
+  "generated": "2026-12-14T07:28:43.388Z",
   "sources": [
     "Yahoo Finance",
     "CoinGecko"
   ],
   "entries": [
+    {
+      "id": "sem51-2026",
+      "week": "Sem. 51",
+      "date": "2026-12-14",
+      "title": "Marchés sous pression · biais vendeur partout",
+      "method": "Lecture des 4 grands indices (S&P, Nasdaq, CAC, Dow) + 2 crypto majors (BTC, ETH) sur le tf daily. Agrégation des outils RSI · MA20/MA50 · MACD · Bollinger · ADX · ATR · Momentum.",
+      "verdict": {
+        "score": 47,
+        "cls": "neutral",
+        "label": "Indécis"
+      },
+      "indicators": [
+        {
+          "sym": "S&P 500",
+          "read": "RSI 57 · MA20 < MA50 · MACD négatif · -3.2% / 5j",
+          "sig": "bear",
+          "val": "Baissier fort"
+        },
+        {
+          "sym": "Nasdaq",
+          "read": "RSI 59 · MA20 < MA50 · MACD positif · -2.5% / 5j",
+          "sig": "bear",
+          "val": "Plutôt baissier"
+        },
+        {
+          "sym": "CAC 40",
+          "read": "RSI 63 · MA20 > MA50 · MACD positif · -1.4% / 5j",
+          "sig": "bull",
+          "val": "Haussier fort"
+        },
+        {
+          "sym": "Dow",
+          "read": "RSI 57 · MA20 < MA50 · MACD négatif · -3.5% / 5j",
+          "sig": "bear",
+          "val": "Plutôt baissier"
+        },
+        {
+          "sym": "BTC",
+          "read": "RSI 29 · MA20 < MA50 · MACD positif · -6.3% / 5j",
+          "sig": "neutral",
+          "val": "Indécis"
+        },
+        {
+          "sym": "ETH",
+          "read": "RSI 35 · MA20 < MA50 · MACD positif · -2.1% / 5j",
+          "sig": "bear",
+          "val": "Plutôt baissier"
+        }
+      ],
+      "conclusion": "<strong class=\"neutral\">Marché sans conviction.</strong> Les outils sont partagés, aucun signal franc d'un côté ou de l'autre. Mieux vaut attendre une confirmation avant de prendre position.",
+      "generated": "2026-12-14T07:28:43.388Z"
+    },
     {
       "id": "sem49-2026",
       "week": "Sem. 49",
@@ -576,58 +628,6 @@
       ],
       "conclusion": "<strong class=\"bull\">Biais acheteur modéré.</strong> La majorité des outils signalent un environnement favorable, mais sans unanimité. La prudence reste de mise sur les zones tendues.",
       "generated": "2026-09-27T21:04:43.965Z"
-    },
-    {
-      "id": "sem38-2026",
-      "week": "Sem. 38",
-      "date": "2026-09-20",
-      "title": "Marchés mitigés · biais baissier prudent",
-      "method": "Lecture des 4 grands indices (S&P, Nasdaq, CAC, Dow) + 2 crypto majors (BTC, ETH) sur le tf daily. Agrégation des outils RSI · MA20/MA50 · MACD · Bollinger · ADX · ATR · Momentum.",
-      "verdict": {
-        "score": 43,
-        "cls": "neutral",
-        "label": "Plutôt baissier"
-      },
-      "indicators": [
-        {
-          "sym": "S&P 500",
-          "read": "RSI 45 · MA20 > MA50 · MACD négatif",
-          "sig": "bear",
-          "val": "Plutôt baissier"
-        },
-        {
-          "sym": "Nasdaq",
-          "read": "RSI 52 · MA20 > MA50 · MACD négatif · +0.7% / 5j",
-          "sig": "neutral",
-          "val": "Indécis"
-        },
-        {
-          "sym": "CAC 40",
-          "read": "RSI 30 · MA20 < MA50 · MACD négatif · -1.4% / 5j",
-          "sig": "bear",
-          "val": "Baissier fort"
-        },
-        {
-          "sym": "Dow",
-          "read": "RSI 33 · MA20 < MA50 · MACD négatif · -1.7% / 5j",
-          "sig": "bear",
-          "val": "Baissier fort"
-        },
-        {
-          "sym": "BTC",
-          "read": "RSI 53 · MA20 > MA50 · MACD négatif · +7.4% / 5j",
-          "sig": "neutral",
-          "val": "Indécis"
-        },
-        {
-          "sym": "ETH",
-          "read": "RSI 60 · MA20 > MA50 · MACD positif · +10.0% / 5j",
-          "sig": "bull",
-          "val": "Haussier fort"
-        }
-      ],
-      "conclusion": "<strong class=\"bear\">Biais vendeur modéré.</strong> Plus de signaux baissiers qu'acheteurs. Les zones de survente (RSI < 30) peuvent provoquer des rebonds techniques mais la pression reste à la baisse.",
-      "generated": "2026-09-20T20:31:06.305Z"
     }
   ]
 }
