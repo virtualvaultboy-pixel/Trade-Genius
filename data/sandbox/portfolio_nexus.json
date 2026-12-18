@@ -6,7 +6,7 @@
   "icon": "₿",
   "created_at": "2026-05-30T17:55:42.950Z",
   "capital_initial": 1000,
-  "cash": 916.3769228645057,
+  "cash": 828.7722054155818,
   "positions": [
     {
       "id": "pos-1796900956186-m0m5",
@@ -38,8 +38,70 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 433.5116343229892,
-      "age_days": 5
+      "current_price": 438.4291387955281,
+      "age_days": 6
+    },
+    {
+      "id": "pos-1797559173501-va5n",
+      "asset": "DOGE",
+      "kind": "crypto",
+      "agent": "nova",
+      "type": "doji-haussier",
+      "entry": 0.04556627682005403,
+      "stop": 0.04403669246291525,
+      "tp1": 0.04934974327567489,
+      "tp2": 0.053133209731295754,
+      "initial_stop": 0.04403669246291525,
+      "high_since_entry": 0.04556627682005403,
+      "rr1": 2.47,
+      "rr2": 4.95,
+      "risk_pct": 0.03356834185025179,
+      "size_eur": 44.90246922036077,
+      "quality_score": 74,
+      "sizing_pct": 7,
+      "trailing_after_tp1": true,
+      "trailing_active": false,
+      "pyramiding_pct": 30,
+      "pyramided": false,
+      "stacked": false,
+      "opened_at": "2026-12-18T01:59:33.501Z",
+      "opened_at_cycle": 145,
+      "opened_at_date": "2026-12-18",
+      "status": "open",
+      "touched_tp1": false,
+      "closed_at": null,
+      "pnl_eur": null
+    },
+    {
+      "id": "pos-1797559173501-apo5",
+      "asset": "BTC",
+      "kind": "crypto",
+      "agent": "kairo",
+      "type": "kairo-shortMomentum",
+      "entry": 44813.89991133697,
+      "stop": 48920.630205791604,
+      "tp1": 41080.50873456003,
+      "tp2": 36413.76976358887,
+      "initial_stop": 48920.630205791604,
+      "high_since_entry": 44813.89991133697,
+      "rr1": 0.91,
+      "rr2": 2.05,
+      "risk_pct": 0.09163965427199332,
+      "size_eur": 42.70224822856309,
+      "quality_score": 69,
+      "sizing_pct": 7,
+      "trailing_after_tp1": true,
+      "trailing_active": false,
+      "pyramiding_pct": 30,
+      "pyramided": false,
+      "stacked": false,
+      "opened_at": "2026-12-18T01:59:33.501Z",
+      "opened_at_cycle": 145,
+      "opened_at_date": "2026-12-18",
+      "status": "open",
+      "touched_tp1": false,
+      "closed_at": null,
+      "pnl_eur": null
     }
   ],
   "closed_trades": [
@@ -4602,7 +4664,14 @@
       "equity": 955.28,
       "cash": 916.38,
       "positions_count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "cycle": 145,
+      "equity": 955.72,
+      "cash": 828.77,
+      "positions_count": 3
     }
   ],
-  "last_cycle": "2026-12-17"
+  "last_cycle": "2026-12-18"
 }
