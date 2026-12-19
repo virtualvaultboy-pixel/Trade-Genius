@@ -6,7 +6,7 @@
   "icon": "🔥",
   "created_at": "2026-05-30T17:55:42.943Z",
   "capital_initial": 1000,
-  "cash": 759.8770372936906,
+  "cash": 697.9379165433794,
   "positions": [
     {
       "id": "pos-1796990234430-11rv",
@@ -38,8 +38,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 96.44,
-      "age_days": 5
+      "current_price": 96.92,
+      "age_days": 6
     },
     {
       "id": "pos-1797415635568-um5h",
@@ -48,31 +48,32 @@
       "agent": "nova",
       "type": "grid-week-A",
       "entry": 1072.260009765625,
-      "stop": 1062.0768326098703,
+      "stop": 1072.260009765625,
       "tp1": 1097.7179526550117,
       "tp2": 1123.1758955443984,
       "initial_stop": 1062.0768326098703,
-      "high_since_entry": 1093.04,
+      "high_since_entry": 1106.31,
       "rr1": 2.5,
       "rr2": 5,
       "risk_pct": 0.009496928975259054,
-      "size_eur": 66.68319568281785,
+      "size_eur": 100.02479352422678,
       "quality_score": 61,
       "sizing_pct": 10,
       "trailing_after_tp1": true,
-      "trailing_active": false,
+      "trailing_active": true,
       "pyramiding_pct": 50,
-      "pyramided": false,
+      "pyramided": true,
       "stacked": false,
       "opened_at": "2026-12-16T10:07:15.568Z",
       "opened_at_cycle": 143,
       "opened_at_date": "2026-12-16",
       "status": "open",
-      "touched_tp1": false,
+      "touched_tp1": true,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 1093.04,
-      "age_days": 2
+      "current_price": 1106.31,
+      "age_days": 3,
+      "size_eur_added": 33.34159784140893
     },
     {
       "id": "pos-1797476752243-20bq",
@@ -85,7 +86,7 @@
       "tp1": 122.55678639294145,
       "tp2": 125.68357248070711,
       "initial_stop": 118.17928587006952,
-      "high_since_entry": 120.12,
+      "high_since_entry": 121.78,
       "rr1": 2.5,
       "rr2": 5,
       "risk_pct": 0.010472363994895326,
@@ -104,8 +105,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 120.12,
-      "age_days": 1
+      "current_price": 121.78,
+      "age_days": 2
     },
     {
       "id": "pos-1797476752243-gl2p",
@@ -118,7 +119,7 @@
       "tp1": 336.85428815743046,
       "tp2": 345.16856776993905,
       "initial_stop": 325.21429669991846,
-      "high_since_entry": 330.11,
+      "high_since_entry": 332.2,
       "rr1": 2.5,
       "rr2": 5,
       "risk_pct": 0.010122699697162394,
@@ -137,8 +138,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 330.11,
-      "age_days": 1
+      "current_price": 332.2,
+      "age_days": 2
     },
     {
       "id": "pos-1797559173316-bvwr",
@@ -147,29 +148,32 @@
       "agent": "nova",
       "type": "grid-week-A",
       "entry": 68198.4296875,
-      "stop": 67716.70312279262,
+      "stop": 68198.4296875,
       "tp1": 69402.74609926844,
       "tp2": 70607.06251103687,
       "initial_stop": 67716.70312279262,
-      "high_since_entry": 68198.4296875,
+      "high_since_entry": 69837.42,
       "rr1": 2.5,
       "rr2": 5,
       "risk_pct": 0.007063602005423815,
-      "size_eur": 57.19504581780467,
+      "size_eur": 85.792568726707,
       "quality_score": 86,
       "sizing_pct": 10,
       "trailing_after_tp1": true,
-      "trailing_active": false,
+      "trailing_active": true,
       "pyramiding_pct": 50,
-      "pyramided": false,
+      "pyramided": true,
       "stacked": false,
       "opened_at": "2026-12-18T01:59:33.316Z",
       "opened_at_cycle": 145,
       "opened_at_date": "2026-12-18",
       "status": "open",
-      "touched_tp1": false,
+      "touched_tp1": true,
       "closed_at": null,
-      "pnl_eur": null
+      "pnl_eur": null,
+      "current_price": 69837.42,
+      "age_days": 1,
+      "size_eur_added": 28.597522908902334
     }
   ],
   "closed_trades": [
@@ -8262,7 +8266,14 @@
       "equity": 1116.12,
       "cash": 759.88,
       "positions_count": 5
+    },
+    {
+      "date": "2026-12-19",
+      "cycle": 146,
+      "equity": 1121.89,
+      "cash": 697.94,
+      "positions_count": 5
     }
   ],
-  "last_cycle": "2026-12-18"
+  "last_cycle": "2026-12-19"
 }
