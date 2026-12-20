@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T07:28:43.388Z",
+  "generated": "2026-12-20T21:15:04.748Z",
   "sources": [
     "Yahoo Finance",
     "CoinGecko"
@@ -8,54 +8,54 @@
     {
       "id": "sem51-2026",
       "week": "Sem. 51",
-      "date": "2026-12-14",
-      "title": "Marchés sous pression · biais vendeur partout",
+      "date": "2026-12-20",
+      "title": "Marchés mitigés · biais baissier prudent",
       "method": "Lecture des 4 grands indices (S&P, Nasdaq, CAC, Dow) + 2 crypto majors (BTC, ETH) sur le tf daily. Agrégation des outils RSI · MA20/MA50 · MACD · Bollinger · ADX · ATR · Momentum.",
       "verdict": {
-        "score": 47,
+        "score": 45,
         "cls": "neutral",
         "label": "Indécis"
       },
       "indicators": [
         {
           "sym": "S&P 500",
-          "read": "RSI 57 · MA20 < MA50 · MACD négatif · -3.2% / 5j",
-          "sig": "bear",
-          "val": "Baissier fort"
+          "read": "RSI 48 · MA20 < MA50 · MACD positif · +3.3% / 5j",
+          "sig": "bull",
+          "val": "Plutôt haussier"
         },
         {
           "sym": "Nasdaq",
-          "read": "RSI 59 · MA20 < MA50 · MACD positif · -2.5% / 5j",
-          "sig": "bear",
-          "val": "Plutôt baissier"
-        },
-        {
-          "sym": "CAC 40",
-          "read": "RSI 63 · MA20 > MA50 · MACD positif · -1.4% / 5j",
-          "sig": "bull",
-          "val": "Haussier fort"
-        },
-        {
-          "sym": "Dow",
-          "read": "RSI 57 · MA20 < MA50 · MACD négatif · -3.5% / 5j",
-          "sig": "bear",
-          "val": "Plutôt baissier"
-        },
-        {
-          "sym": "BTC",
-          "read": "RSI 29 · MA20 < MA50 · MACD positif · -6.3% / 5j",
+          "read": "RSI 54 · MA20 < MA50 · MACD positif · +5.5% / 5j",
           "sig": "neutral",
           "val": "Indécis"
         },
         {
-          "sym": "ETH",
-          "read": "RSI 35 · MA20 < MA50 · MACD positif · -2.1% / 5j",
+          "sym": "CAC 40",
+          "read": "RSI 50 · MA20 > MA50 · MACD négatif · -0.9% / 5j",
           "sig": "bear",
           "val": "Plutôt baissier"
+        },
+        {
+          "sym": "Dow",
+          "read": "RSI 40 · MA20 < MA50 · MACD négatif · +1.2% / 5j",
+          "sig": "bear",
+          "val": "Baissier fort"
+        },
+        {
+          "sym": "BTC",
+          "read": "RSI 51 · MA20 < MA50 · MACD positif · +5.4% / 5j",
+          "sig": "bear",
+          "val": "Plutôt baissier"
+        },
+        {
+          "sym": "ETH",
+          "read": "RSI 61 · MA20 < MA50 · MACD positif · +12.2% / 5j",
+          "sig": "bull",
+          "val": "Haussier fort"
         }
       ],
       "conclusion": "<strong class=\"neutral\">Marché sans conviction.</strong> Les outils sont partagés, aucun signal franc d'un côté ou de l'autre. Mieux vaut attendre une confirmation avant de prendre position.",
-      "generated": "2026-12-14T07:28:43.388Z"
+      "generated": "2026-12-20T21:15:04.748Z"
     },
     {
       "id": "sem49-2026",
