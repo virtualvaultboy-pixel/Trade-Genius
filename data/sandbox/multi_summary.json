@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-19T01:56:47.899Z",
-  "date": "2026-12-19",
+  "generated": "2026-12-22T03:43:34.393Z",
+  "date": "2026-12-22",
   "capital_initial_per_sandbox": 1000,
   "sandboxes": [
     {
       "sandbox_id": "bastion",
       "ia_name": "BASTION",
-      "trades_closed": 164,
+      "trades_closed": 165,
       "trades_open": 5,
-      "win_rate": 0.256,
-      "profit_factor": 2.73,
-      "total_return_pct": 19.6,
+      "win_rate": 0.261,
+      "profit_factor": 2.79,
+      "total_return_pct": 19.89,
       "max_drawdown_pct": -2.66,
-      "equity_current": 1195.96,
-      "equity_high": 1195.96,
-      "cash": 722.06
+      "equity_current": 1198.91,
+      "equity_high": 1198.91,
+      "cash": 750.35
     },
     {
       "sandbox_id": "phenix",
@@ -23,9 +23,9 @@
       "trades_open": 5,
       "win_rate": 0.303,
       "profit_factor": 1.73,
-      "total_return_pct": 12.19,
+      "total_return_pct": 12.25,
       "max_drawdown_pct": -1.83,
-      "equity_current": 1121.89,
+      "equity_current": 1122.54,
       "equity_high": 1129.9,
       "cash": 697.94
     },
@@ -36,42 +36,42 @@
       "trades_open": 3,
       "win_rate": 0.238,
       "profit_factor": 0.84,
-      "total_return_pct": -3.13,
+      "total_return_pct": -3,
       "max_drawdown_pct": -6.91,
-      "equity_current": 968.7,
+      "equity_current": 970.02,
       "equity_high": 1017.84,
       "cash": 756.86
     },
     {
       "sandbox_id": "nexus",
       "ia_name": "NEXUS",
-      "trades_closed": 102,
-      "trades_open": 5,
-      "win_rate": 0.196,
-      "profit_factor": 0.65,
-      "total_return_pct": -4.15,
-      "max_drawdown_pct": -6.23,
-      "equity_current": 958.55,
+      "trades_closed": 104,
+      "trades_open": 4,
+      "win_rate": 0.202,
+      "profit_factor": 0.67,
+      "total_return_pct": -4.57,
+      "max_drawdown_pct": -6.26,
+      "equity_current": 954.31,
       "equity_high": 1018.07,
-      "cash": 734.59
+      "cash": 778.7
     },
     {
       "sandbox_id": "volt",
       "ia_name": "VOLT",
       "trades_closed": 19,
-      "trades_open": 0,
+      "trades_open": 1,
       "win_rate": 0.263,
       "profit_factor": 1.98,
       "total_return_pct": 0.89,
       "max_drawdown_pct": -0.45,
       "equity_current": 1008.92,
       "equity_high": 1012.78,
-      "cash": 1008.92
+      "cash": 973.61
     }
   ],
   "aggregate": {
-    "equity_total": 5254.02,
-    "trades_total": 608,
+    "equity_total": 5254.7,
+    "trades_total": 611,
     "trades_open": 18
   }
 }

@@ -6,8 +6,40 @@
   "icon": "⚡",
   "created_at": "2026-05-30T17:55:42.952Z",
   "capital_initial": 1000,
-  "cash": 1008.9181560091904,
-  "positions": [],
+  "cash": 973.6060205488687,
+  "positions": [
+    {
+      "id": "pos-1797911014392-0myb",
+      "asset": "NEAR",
+      "kind": "crypto",
+      "agent": "volt",
+      "type": "volt-D-A-contrarian",
+      "entry": 2.1682383501281923,
+      "stop": 2.1126099285420015,
+      "tp1": 2.376844931076408,
+      "tp2": 2.5854515120246235,
+      "initial_stop": 2.1126099285420015,
+      "high_since_entry": 2.1682383501281923,
+      "rr1": 3.75,
+      "rr2": 7.5,
+      "risk_pct": 0.025656045417194077,
+      "size_eur": 35.31213546032167,
+      "quality_score": 85,
+      "sizing_pct": 5,
+      "trailing_after_tp1": true,
+      "trailing_active": false,
+      "pyramiding_pct": 0,
+      "pyramided": false,
+      "stacked": false,
+      "opened_at": "2026-12-22T03:43:34.392Z",
+      "opened_at_cycle": 147,
+      "opened_at_date": "2026-12-22",
+      "status": "open",
+      "touched_tp1": false,
+      "closed_at": null,
+      "pnl_eur": null
+    }
+  ],
   "closed_trades": [
     {
       "id": "pos-1780502745888-35za",
@@ -1697,7 +1729,14 @@
       "equity": 1008.92,
       "cash": 1008.92,
       "positions_count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "cycle": 147,
+      "equity": 1008.92,
+      "cash": 973.61,
+      "positions_count": 1
     }
   ],
-  "last_cycle": "2026-12-19"
+  "last_cycle": "2026-12-22"
 }
