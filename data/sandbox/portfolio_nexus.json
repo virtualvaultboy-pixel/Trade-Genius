@@ -38,8 +38,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 446.3935841890974,
-      "age_days": 8
+      "current_price": 450.96605669160914,
+      "age_days": 9
     },
     {
       "id": "pos-1797645407895-atrt",
@@ -71,8 +71,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 4.357981933157982,
-      "age_days": 1
+      "current_price": 4.244835739237351,
+      "age_days": 2
     },
     {
       "id": "pos-1797645407895-2b6o",
@@ -104,8 +104,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 1505.3709287870824,
-      "age_days": 1
+      "current_price": 1523.6495859464644,
+      "age_days": 2
     },
     {
       "id": "pos-1797911014389-2ssa",
@@ -118,7 +118,7 @@
       "tp1": 2.4463804580591466,
       "tp2": 2.7245225659901005,
       "initial_stop": 2.1126099285420015,
-      "high_since_entry": 2.1682383501281923,
+      "high_since_entry": 2.1751043739784173,
       "rr1": 5,
       "rr2": 10,
       "risk_pct": 0.025656045417194077,
@@ -136,7 +136,9 @@
       "status": "open",
       "touched_tp1": false,
       "closed_at": null,
-      "pnl_eur": null
+      "pnl_eur": null,
+      "current_price": 2.1751043739784173,
+      "age_days": 1
     }
   ],
   "closed_trades": [
@@ -4826,7 +4828,14 @@
       "equity": 954.31,
       "cash": 778.7,
       "positions_count": 4
+    },
+    {
+      "date": "2026-12-23",
+      "cycle": 148,
+      "equity": 954.34,
+      "cash": 778.7,
+      "positions_count": 4
     }
   ],
-  "last_cycle": "2026-12-22"
+  "last_cycle": "2026-12-23"
 }
