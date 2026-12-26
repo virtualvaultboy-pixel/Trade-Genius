@@ -39,7 +39,7 @@
       "closed_at": null,
       "pnl_eur": null,
       "current_price": 100.8,
-      "age_days": 10
+      "age_days": 11
     },
     {
       "id": "pos-1797476752243-20bq",
@@ -72,7 +72,7 @@
       "closed_at": null,
       "pnl_eur": null,
       "current_price": 124.71,
-      "age_days": 6,
+      "age_days": 7,
       "size_eur_added": 33.07908380854563
     },
     {
@@ -106,7 +106,7 @@
       "closed_at": null,
       "pnl_eur": null,
       "current_price": 332.4,
-      "age_days": 6
+      "age_days": 7
     },
     {
       "id": "pos-1798167353088-gihh",
@@ -137,7 +137,9 @@
       "status": "open",
       "touched_tp1": false,
       "closed_at": null,
-      "pnl_eur": null
+      "pnl_eur": null,
+      "current_price": 120.04,
+      "age_days": 1
     },
     {
       "id": "pos-1798167353088-ehr9",
@@ -168,7 +170,9 @@
       "status": "open",
       "touched_tp1": false,
       "closed_at": null,
-      "pnl_eur": null
+      "pnl_eur": null,
+      "current_price": 168.66,
+      "age_days": 1
     }
   ],
   "closed_trades": [
@@ -8473,7 +8477,14 @@
       "equity": 1128.7,
       "cash": 739.89,
       "positions_count": 5
+    },
+    {
+      "date": "2026-12-26",
+      "cycle": 151,
+      "equity": 1128.7,
+      "cash": 739.89,
+      "positions_count": 5
     }
   ],
-  "last_cycle": "2026-12-25"
+  "last_cycle": "2026-12-26"
 }
