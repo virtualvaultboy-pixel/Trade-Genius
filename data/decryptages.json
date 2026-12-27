@@ -1,10 +1,62 @@
 {
-  "generated": "2026-12-20T21:15:04.748Z",
+  "generated": "2026-12-27T21:58:04.379Z",
   "sources": [
     "Yahoo Finance",
     "CoinGecko"
   ],
   "entries": [
+    {
+      "id": "sem52-2026",
+      "week": "Sem. 52",
+      "date": "2026-12-27",
+      "title": "Marchés portés · les hausses dominent",
+      "method": "Lecture des 4 grands indices (S&P, Nasdaq, CAC, Dow) + 2 crypto majors (BTC, ETH) sur le tf daily. Agrégation des outils RSI · MA20/MA50 · MACD · Bollinger · ADX · ATR · Momentum.",
+      "verdict": {
+        "score": 75,
+        "cls": "bull",
+        "label": "Haussier fort"
+      },
+      "indicators": [
+        {
+          "sym": "S&P 500",
+          "read": "RSI 56 · MA20 < MA50 · MACD positif · +3.3% / 5j",
+          "sig": "bull",
+          "val": "Haussier fort"
+        },
+        {
+          "sym": "Nasdaq",
+          "read": "RSI 61 · MA20 < MA50 · MACD positif · +3.1% / 5j",
+          "sig": "bull",
+          "val": "Plutôt haussier"
+        },
+        {
+          "sym": "CAC 40",
+          "read": "RSI 52 · MA20 > MA50 · MACD positif · +3.8% / 5j",
+          "sig": "bull",
+          "val": "Haussier fort"
+        },
+        {
+          "sym": "Dow",
+          "read": "RSI 48 · MA20 < MA50 · MACD positif · +3.2% / 5j",
+          "sig": "bull",
+          "val": "Plutôt haussier"
+        },
+        {
+          "sym": "BTC",
+          "read": "RSI 56 · MA20 < MA50 · MACD positif · +3.3% / 5j",
+          "sig": "bull",
+          "val": "Haussier fort"
+        },
+        {
+          "sym": "ETH",
+          "read": "RSI 60 · MA20 < MA50 · MACD positif · +2.5% / 5j",
+          "sig": "bull",
+          "val": "Haussier fort"
+        }
+      ],
+      "conclusion": "<strong class=\"bull\">Vague haussière confirmée.</strong> Plus de 5 actifs majeurs sur 6 pointent dans la même direction, avec ADX qui valide la dynamique. À surveiller : les zones de surachat (RSI > 70) qui peuvent appeler une pause.",
+      "generated": "2026-12-27T21:58:04.379Z"
+    },
     {
       "id": "sem51-2026",
       "week": "Sem. 51",
@@ -576,58 +628,6 @@
       ],
       "conclusion": "<strong class=\"bull\">Biais acheteur modéré.</strong> La majorité des outils signalent un environnement favorable, mais sans unanimité. La prudence reste de mise sur les zones tendues.",
       "generated": "2026-10-04T21:01:47.666Z"
-    },
-    {
-      "id": "sem39-2026",
-      "week": "Sem. 39",
-      "date": "2026-09-27",
-      "title": "Marchés portés · les hausses dominent",
-      "method": "Lecture des 4 grands indices (S&P, Nasdaq, CAC, Dow) + 2 crypto majors (BTC, ETH) sur le tf daily. Agrégation des outils RSI · MA20/MA50 · MACD · Bollinger · ADX · ATR · Momentum.",
-      "verdict": {
-        "score": 59,
-        "cls": "neutral",
-        "label": "Indécis"
-      },
-      "indicators": [
-        {
-          "sym": "S&P 500",
-          "read": "RSI 52 · MA20 > MA50 · MACD positif · +1.2% / 5j",
-          "sig": "bull",
-          "val": "Haussier fort"
-        },
-        {
-          "sym": "Nasdaq",
-          "read": "RSI 60 · MA20 > MA50 · MACD positif · +2.1% / 5j",
-          "sig": "bull",
-          "val": "Haussier fort"
-        },
-        {
-          "sym": "CAC 40",
-          "read": "RSI 35 · MA20 < MA50 · MACD positif · +0.2% / 5j",
-          "sig": "bear",
-          "val": "Baissier fort"
-        },
-        {
-          "sym": "Dow",
-          "read": "RSI 34 · MA20 < MA50 · MACD négatif · +0.3% / 5j",
-          "sig": "bear",
-          "val": "Baissier fort"
-        },
-        {
-          "sym": "BTC",
-          "read": "RSI 71 · MA20 > MA50 · MACD positif · -1.9% / 5j",
-          "sig": "bull",
-          "val": "Haussier fort"
-        },
-        {
-          "sym": "ETH",
-          "read": "RSI 66 · MA20 > MA50 · MACD négatif · -2.4% / 5j",
-          "sig": "bull",
-          "val": "Haussier fort"
-        }
-      ],
-      "conclusion": "<strong class=\"bull\">Biais acheteur modéré.</strong> La majorité des outils signalent un environnement favorable, mais sans unanimité. La prudence reste de mise sur les zones tendues.",
-      "generated": "2026-09-27T21:04:43.965Z"
     }
   ]
 }
