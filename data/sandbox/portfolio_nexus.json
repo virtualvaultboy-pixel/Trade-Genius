@@ -6,7 +6,7 @@
   "icon": "₿",
   "created_at": "2026-05-30T17:55:42.950Z",
   "capital_initial": 1000,
-  "cash": 778.704810313453,
+  "cash": 766.764881439881,
   "positions": [
     {
       "id": "pos-1796900956186-m0m5",
@@ -38,8 +38,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 465.0712873232158,
-      "age_days": 12
+      "current_price": 463.75066226139927,
+      "age_days": 13
     },
     {
       "id": "pos-1797645407895-atrt",
@@ -48,31 +48,32 @@
       "agent": "kairo",
       "type": "kairo-momentum",
       "entry": 4.384846506342033,
-      "stop": 4.119366354192737,
+      "stop": 4.384846506342033,
       "tp1": 4.626192099205029,
       "tp2": 4.927874090283773,
       "initial_stop": 4.119366354192737,
-      "high_since_entry": 4.476810151942516,
+      "high_since_entry": 4.778851573130026,
       "rr1": 0.91,
       "rr2": 2.05,
       "risk_pct": 0.06054491343432847,
-      "size_eur": 39.7997629119064,
+      "size_eur": 51.739691785478314,
       "quality_score": 69,
       "sizing_pct": 7,
       "trailing_after_tp1": true,
-      "trailing_active": false,
+      "trailing_active": true,
       "pyramiding_pct": 30,
-      "pyramided": false,
+      "pyramided": true,
       "stacked": false,
       "opened_at": "2026-12-19T01:56:47.895Z",
       "opened_at_cycle": 146,
       "opened_at_date": "2026-12-19",
       "status": "open",
-      "touched_tp1": false,
+      "touched_tp1": true,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 4.455452689976093,
-      "age_days": 5
+      "current_price": 4.778851573130026,
+      "age_days": 6,
+      "size_eur_added": 11.939928873571919
     },
     {
       "id": "pos-1797645407895-2b6o",
@@ -104,8 +105,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 1582.0197947599843,
-      "age_days": 5
+      "current_price": 1581.6127247927977,
+      "age_days": 6
     },
     {
       "id": "pos-1797911014389-2ssa",
@@ -137,8 +138,8 @@
       "touched_tp1": false,
       "closed_at": null,
       "pnl_eur": null,
-      "current_price": 2.2655669076466927,
-      "age_days": 4
+      "current_price": 2.2566756825179914,
+      "age_days": 5
     }
   ],
   "closed_trades": [
@@ -4856,7 +4857,14 @@
       "equity": 961.41,
       "cash": 778.7,
       "positions_count": 4
+    },
+    {
+      "date": "2026-12-29",
+      "cycle": 152,
+      "equity": 965.05,
+      "cash": 766.76,
+      "positions_count": 4
     }
   ],
-  "last_cycle": "2026-12-26"
+  "last_cycle": "2026-12-29"
 }
