@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-01T14:02:41.018Z",
+  "source": "gh-actions-cron",
+  "strategy": {
+    "name": "TG Winner",
+    "version": "1.0.0",
+    "description": "Mix 50% Buy & Hold safe + 50% META 3 IAs leveraged. Rebalance mensuel.",
+    "rebalanceFrequency": "monthly",
+    "expectedPerf": {
+      "annualReturnPct": 23.1,
+      "maxDrawdownPct": -33.2,
+      "calmar": 0.69,
+      "worstMonthPct": -13.34,
+      "bestMonthPct": 27.5,
+      "mcProbProfit": 1,
+      "mcProbAnnual15plus": 0.83,
+      "backtestPeriod": "2016-09 -> 2026-01",
+      "backtestYears": 9.2
+    },
+    "disclaimer": "Performance passee ne prejuge pas du futur. Pas de conseil d'investissement.",
+    "nextRebalance": "2027-02-01"
+  },
+  "fx": {
+    "eurToUsd": 1.0585,
+    "source": "frankfurter.app",
+    "fetchedAt": "2026-12-31"
+  },
+  "basket": [
+    {
+      "ticker": "SPY",
+      "yahoo": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "kind": "etf",
+      "weightPct": 30,
+      "role": "Base US large cap (volet B&H safe)",
+      "priceUsd": 723.41,
+      "currency": "USD",
+      "priceSource": "yahoo"
+    },
+    {
+      "ticker": "TLT",
+      "yahoo": "TLT",
+      "name": "iShares 20+ Year Treasury Bond ETF",
+      "kind": "etf",
+      "weightPct": 25,
+      "role": "Hedge taux (volet B&H + META)",
+      "priceUsd": 77.79,
+      "currency": "USD",
+      "priceSource": "yahoo"
+    },
+    {
+      "ticker": "TQQQ",
+      "yahoo": "TQQQ",
+      "name": "ProShares UltraPro QQQ (3x Nasdaq)",
+      "kind": "etf-leveraged",
+      "weightPct": 18.3,
+      "role": "Moteur leveraged tech (volet META)",
+      "priceUsd": 50.05,
+      "currency": "USD",
+      "priceSource": "yahoo"
+    },
+    {
+      "ticker": "GLD",
+      "yahoo": "GLD",
+      "name": "SPDR Gold Shares",
+      "kind": "etf",
+      "weightPct": 10,
+      "role": "Hedge or (volet B&H + META)",
+      "priceUsd": 326.88,
+      "currency": "USD",
+      "priceSource": "yahoo"
+    },
+    {
+      "ticker": "BTC",
+      "yahoo": "BTC-USD",
+      "name": "Bitcoin",
+      "kind": "crypto",
+      "weightPct": 6.7,
+      "role": "Crypto majeure (volet META)",
+      "priceUsd": 49499.83,
+      "currency": "USD",
+      "priceSource": "yahoo"
+    },
+    {
+      "ticker": "ETH",
+      "yahoo": "ETH-USD",
+      "name": "Ethereum",
+      "kind": "crypto",
+      "weightPct": 5,
+      "role": "Crypto majeure (volet META)",
+      "priceUsd": 1620.44,
+      "currency": "USD",
+      "priceSource": "yahoo"
+    },
+    {
+      "ticker": "SOL",
+      "yahoo": "SOL-USD",
+      "name": "Solana",
+      "kind": "crypto",
+      "weightPct": 3.3,
+      "role": "Crypto satellite (volet META)",
+      "priceUsd": 60.97,
+      "currency": "USD",
+      "priceSource": "yahoo"
+    },
+    {
+      "ticker": "XLK",
+      "yahoo": "XLK",
+      "name": "Technology Select Sector SPDR",
+      "kind": "etf",
+      "weightPct": 1.7,
+      "role": "Sector tech (volet META MIXTE)",
+      "priceUsd": 162.99,
+      "currency": "USD",
+      "priceSource": "yahoo"
+    }
+  ],
+  "exampleAllocations": [
+    {
+      "capitalEur": 1000,
+      "lines": [
+        {
+          "ticker": "SPY",
+          "weightPct": 30,
+          "amountEur": 300,
+          "amountUsd": 317.55,
+          "unitsApprox": 0.438963
+        },
+        {
+          "ticker": "TLT",
+          "weightPct": 25,
+          "amountEur": 250,
+          "amountUsd": 264.63,
+          "unitsApprox": 3.401851
+        },
+        {
+          "ticker": "TQQQ",
+          "weightPct": 18.3,
+          "amountEur": 183,
+          "amountUsd": 193.71,
+          "unitsApprox": 3.87033
+        },
+        {
+          "ticker": "GLD",
+          "weightPct": 10,
+          "amountEur": 100,
+          "amountUsd": 105.85,
+          "unitsApprox": 0.323819
+        },
+        {
+          "ticker": "BTC",
+          "weightPct": 6.7,
+          "amountEur": 67,
+          "amountUsd": 70.92,
+          "unitsApprox": 0.001433
+        },
+        {
+          "ticker": "ETH",
+          "weightPct": 5,
+          "amountEur": 50,
+          "amountUsd": 52.92,
+          "unitsApprox": 0.032658
+        },
+        {
+          "ticker": "SOL",
+          "weightPct": 3.3,
+          "amountEur": 33,
+          "amountUsd": 34.93,
+          "unitsApprox": 0.572905
+        },
+        {
+          "ticker": "XLK",
+          "weightPct": 1.7,
+          "amountEur": 17,
+          "amountUsd": 17.99,
+          "unitsApprox": 0.110375
+        }
+      ]
+    },
+    {
+      "capitalEur": 10000,
+      "lines": [
+        {
+          "ticker": "SPY",
+          "weightPct": 30,
+          "amountEur": 3000,
+          "amountUsd": 3175.5,
+          "unitsApprox": 4.389627
+        },
+        {
+          "ticker": "TLT",
+          "weightPct": 25,
+          "amountEur": 2500,
+          "amountUsd": 2646.25,
+          "unitsApprox": 34.017869
+        },
+        {
+          "ticker": "TQQQ",
+          "weightPct": 18.3,
+          "amountEur": 1830,
+          "amountUsd": 1937.06,
+          "unitsApprox": 38.702498
+        },
+        {
+          "ticker": "GLD",
+          "weightPct": 10,
+          "amountEur": 1000,
+          "amountUsd": 1058.5,
+          "unitsApprox": 3.238191
+        },
+        {
+          "ticker": "BTC",
+          "weightPct": 6.7,
+          "amountEur": 670,
+          "amountUsd": 709.2,
+          "unitsApprox": 0.014327
+        },
+        {
+          "ticker": "ETH",
+          "weightPct": 5,
+          "amountEur": 500,
+          "amountUsd": 529.25,
+          "unitsApprox": 0.326609
+        },
+        {
+          "ticker": "SOL",
+          "weightPct": 3.3,
+          "amountEur": 330,
+          "amountUsd": 349.31,
+          "unitsApprox": 5.729211
+        },
+        {
+          "ticker": "XLK",
+          "weightPct": 1.7,
+          "amountEur": 170,
+          "amountUsd": 179.94,
+          "unitsApprox": 1.103994
+        }
+      ]
+    }
+  ],
+  "brokerHints": [
+    {
+      "broker": "Trade Republic",
+      "availability": "SPY/TLT/TQQQ/GLD/XLK ETF + BTC/ETH/SOL crypto. Fractions OK."
+    },
+    {
+      "broker": "BoursoBank",
+      "availability": "ETF US via CTO. Crypto via integration tiers."
+    },
+    {
+      "broker": "Binance",
+      "availability": "BTC/ETH/SOL natifs. Pas d ETF action."
+    }
+  ]
+}

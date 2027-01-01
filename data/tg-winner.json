@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T00:34:02.347Z",
+  "generatedAt": "2027-01-01T14:02:41.018Z",
   "source": "gh-actions-cron",
   "strategy": {
     "name": "TG Winner",
@@ -19,12 +19,12 @@
       "backtestYears": 9.2
     },
     "disclaimer": "Performance passee ne prejuge pas du futur. Pas de conseil d'investissement.",
-    "nextRebalance": "2027-01-01"
+    "nextRebalance": "2027-02-01"
   },
   "fx": {
-    "eurToUsd": 1.0907,
+    "eurToUsd": 1.0585,
     "source": "frankfurter.app",
-    "fetchedAt": "2026-12-01"
+    "fetchedAt": "2026-12-31"
   },
   "basket": [
     {
@@ -34,7 +34,7 @@
       "kind": "etf",
       "weightPct": 30,
       "role": "Base US large cap (volet B&H safe)",
-      "priceUsd": 739.05,
+      "priceUsd": 723.41,
       "currency": "USD",
       "priceSource": "yahoo"
     },
@@ -45,7 +45,7 @@
       "kind": "etf",
       "weightPct": 25,
       "role": "Hedge taux (volet B&H + META)",
-      "priceUsd": 79.88,
+      "priceUsd": 77.79,
       "currency": "USD",
       "priceSource": "yahoo"
     },
@@ -56,7 +56,7 @@
       "kind": "etf-leveraged",
       "weightPct": 18.3,
       "role": "Moteur leveraged tech (volet META)",
-      "priceUsd": 53.13,
+      "priceUsd": 50.05,
       "currency": "USD",
       "priceSource": "yahoo"
     },
@@ -67,7 +67,7 @@
       "kind": "etf",
       "weightPct": 10,
       "role": "Hedge or (volet B&H + META)",
-      "priceUsd": 330.62,
+      "priceUsd": 326.88,
       "currency": "USD",
       "priceSource": "yahoo"
     },
@@ -78,7 +78,7 @@
       "kind": "crypto",
       "weightPct": 6.7,
       "role": "Crypto majeure (volet META)",
-      "priceUsd": 59691.97,
+      "priceUsd": 49499.83,
       "currency": "USD",
       "priceSource": "yahoo"
     },
@@ -89,7 +89,7 @@
       "kind": "crypto",
       "weightPct": 5,
       "role": "Crypto majeure (volet META)",
-      "priceUsd": 1662.45,
+      "priceUsd": 1620.44,
       "currency": "USD",
       "priceSource": "yahoo"
     },
@@ -100,7 +100,7 @@
       "kind": "crypto",
       "weightPct": 3.3,
       "role": "Crypto satellite (volet META)",
-      "priceUsd": 72.38,
+      "priceUsd": 60.97,
       "currency": "USD",
       "priceSource": "yahoo"
     },
@@ -111,7 +111,7 @@
       "kind": "etf",
       "weightPct": 1.7,
       "role": "Sector tech (volet META MIXTE)",
-      "priceUsd": 165.54,
+      "priceUsd": 162.99,
       "currency": "USD",
       "priceSource": "yahoo"
     }
@@ -124,57 +124,57 @@
           "ticker": "SPY",
           "weightPct": 30,
           "amountEur": 300,
-          "amountUsd": 327.21,
-          "unitsApprox": 0.442744
+          "amountUsd": 317.55,
+          "unitsApprox": 0.438963
         },
         {
           "ticker": "TLT",
           "weightPct": 25,
           "amountEur": 250,
-          "amountUsd": 272.68,
-          "unitsApprox": 3.41362
+          "amountUsd": 264.63,
+          "unitsApprox": 3.401851
         },
         {
           "ticker": "TQQQ",
           "weightPct": 18.3,
           "amountEur": 183,
-          "amountUsd": 199.6,
-          "unitsApprox": 3.756823
+          "amountUsd": 193.71,
+          "unitsApprox": 3.87033
         },
         {
           "ticker": "GLD",
           "weightPct": 10,
           "amountEur": 100,
-          "amountUsd": 109.07,
-          "unitsApprox": 0.329895
+          "amountUsd": 105.85,
+          "unitsApprox": 0.323819
         },
         {
           "ticker": "BTC",
           "weightPct": 6.7,
           "amountEur": 67,
-          "amountUsd": 73.08,
-          "unitsApprox": 0.001224
+          "amountUsd": 70.92,
+          "unitsApprox": 0.001433
         },
         {
           "ticker": "ETH",
           "weightPct": 5,
           "amountEur": 50,
-          "amountUsd": 54.53,
-          "unitsApprox": 0.032801
+          "amountUsd": 52.92,
+          "unitsApprox": 0.032658
         },
         {
           "ticker": "SOL",
           "weightPct": 3.3,
           "amountEur": 33,
-          "amountUsd": 35.99,
-          "unitsApprox": 0.497237
+          "amountUsd": 34.93,
+          "unitsApprox": 0.572905
         },
         {
           "ticker": "XLK",
           "weightPct": 1.7,
           "amountEur": 17,
-          "amountUsd": 18.54,
-          "unitsApprox": 0.111997
+          "amountUsd": 17.99,
+          "unitsApprox": 0.110375
         }
       ]
     },
@@ -185,57 +185,57 @@
           "ticker": "SPY",
           "weightPct": 30,
           "amountEur": 3000,
-          "amountUsd": 3272.1,
-          "unitsApprox": 4.427441
+          "amountUsd": 3175.5,
+          "unitsApprox": 4.389627
         },
         {
           "ticker": "TLT",
           "weightPct": 25,
           "amountEur": 2500,
-          "amountUsd": 2726.75,
-          "unitsApprox": 34.135578
+          "amountUsd": 2646.25,
+          "unitsApprox": 34.017869
         },
         {
           "ticker": "TQQQ",
           "weightPct": 18.3,
           "amountEur": 1830,
-          "amountUsd": 1995.98,
-          "unitsApprox": 37.567852
+          "amountUsd": 1937.06,
+          "unitsApprox": 38.702498
         },
         {
           "ticker": "GLD",
           "weightPct": 10,
           "amountEur": 1000,
-          "amountUsd": 1090.7,
-          "unitsApprox": 3.298953
+          "amountUsd": 1058.5,
+          "unitsApprox": 3.238191
         },
         {
           "ticker": "BTC",
           "weightPct": 6.7,
           "amountEur": 670,
-          "amountUsd": 730.77,
-          "unitsApprox": 0.012242
+          "amountUsd": 709.2,
+          "unitsApprox": 0.014327
         },
         {
           "ticker": "ETH",
           "weightPct": 5,
           "amountEur": 500,
-          "amountUsd": 545.35,
-          "unitsApprox": 0.32804
+          "amountUsd": 529.25,
+          "unitsApprox": 0.326609
         },
         {
           "ticker": "SOL",
           "weightPct": 3.3,
           "amountEur": 330,
-          "amountUsd": 359.93,
-          "unitsApprox": 4.972783
+          "amountUsd": 349.31,
+          "unitsApprox": 5.729211
         },
         {
           "ticker": "XLK",
           "weightPct": 1.7,
           "amountEur": 170,
-          "amountUsd": 185.42,
-          "unitsApprox": 1.120092
+          "amountUsd": 179.94,
+          "unitsApprox": 1.103994
         }
       ]
     }
