@@ -1,14 +1,14 @@
 {
-  "generated": "2027-01-02T12:40:28.785Z",
+  "generated": "2027-01-02T18:45:24.032Z",
   "source": "Pollinations · openai",
   "date": "2027-01-02",
   "title": "Marchés bien orientés sur les majeurs",
-  "summary": "Tour d'horizon multi-univers (36 indices · 11 crypto · 353 actions) : S&P 500 -0.90% (RSI 61, plutôt haussier) · Nasdaq -0.96% (RSI 64, haussier fort) · BTC -0.79% (RSI 50, plutôt baissier) · ETH -1.39% (RSI 46, plutôt haussier) · Apple -0.78% (RSI 45, indécis). Globalement, 217 actifs en biais haussier contre 125 en baissier. On observe une configuration plutôt favorable aux acheteurs. Un trader expérimenté surveillerait surtout les zones de surachat (RSI > 70) ou de survente (RSI < 30) pour timer une entrée, ainsi que la position du prix par rapport à la MA50 pour situer la tendance moyen terme.",
+  "summary": "Tour d'horizon multi-univers (36 indices · 9 crypto · 353 actions) : S&P 500 -0.90% (RSI 61, plutôt haussier) · Nasdaq -0.96% (RSI 64, haussier fort) · SOL -1.46% (RSI 41, baissier fort) · BNB +0.10% (RSI 48, plutôt baissier) · Apple -0.78% (RSI 45, indécis). Globalement, 214 actifs en biais haussier contre 127 en baissier. On observe une configuration plutôt favorable aux acheteurs. Un trader expérimenté surveillerait surtout les zones de surachat (RSI > 70) ou de survente (RSI < 30) pour timer une entrée, ainsi que la position du prix par rapport à la MA50 pour situer la tendance moyen terme.",
   "observations": [
     "S&P 500 : tendance haussière confirmée (RSI 61, bear MA50)",
     "Nasdaq : tendance haussière confirmée (RSI 64, bear MA50)",
-    "BTC : pression vendeuse persistante (RSI 50)",
-    "ETH : tendance haussière confirmée (RSI 46, bear MA50)",
+    "SOL : pression vendeuse persistante (RSI 41)",
+    "BNB : pression vendeuse persistante (RSI 48)",
     "Apple : sans direction nette (RSI 45)"
   ],
   "plan_pedago": [
@@ -1864,17 +1864,7 @@
           "stacked": false,
           "stacked_count": null,
           "stacked_patterns": null,
-          "news_context": {
-            "count": 1,
-            "risk": "normal",
-            "items": [
-              {
-                "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
-                "time": "2026-12-26T15:46:22.000Z",
-                "source": "Investing.com"
-              }
-            ]
-          },
+          "news_context": null,
           "wisdom_adjustment": 4,
           "wisdom_note": "Bottom-fishing post-overreaction",
           "historical_analog": "Tapering tantrum (Bernanke) (2013)",
@@ -4091,17 +4081,7 @@
           "stacked": false,
           "stacked_count": null,
           "stacked_patterns": null,
-          "news_context": {
-            "count": 1,
-            "risk": "normal",
-            "items": [
-              {
-                "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
-                "time": "2026-12-26T15:46:22.000Z",
-                "source": "Investing.com"
-              }
-            ]
-          },
+          "news_context": null,
           "wisdom_adjustment": 4,
           "wisdom_note": "Scalp les overreactions rapides",
           "historical_analog": "Tapering tantrum (Bernanke) (2013)",
@@ -5792,7 +5772,7 @@
             387.54,
             389.99
           ],
-          "quality_score": 60,
+          "quality_score": 63,
           "sizing_pct": 1,
           "sizing_label": "medium",
           "trailing_after_tp1": false,
@@ -5807,17 +5787,17 @@
           "stacked_count": null,
           "stacked_patterns": null,
           "news_context": {
-            "count": 2,
-            "risk": "caution",
+            "count": 3,
+            "risk": "alert",
             "items": [
               {
-                "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
-                "time": "2026-12-29T11:54:55.000Z",
+                "title": "Tesla outstrips delivery estimates as European recovery drives growth",
+                "time": "2027-01-02T16:12:40.000Z",
                 "source": "Investing.com"
               },
               {
-                "title": "NHTSA expands Tesla door handle probe to 3.7M vehicles",
-                "time": "2026-12-29T11:49:28.000Z",
+                "title": "Tesla deliveries hit record in 2026, beating estimates as European demand rebounds",
+                "time": "2027-01-02T15:40:56.000Z",
                 "source": "Investing.com"
               }
             ]
@@ -5825,13 +5805,13 @@
           "wisdom_adjustment": 4,
           "wisdom_note": "Scalp les overreactions rapides",
           "historical_analog": "Tapering tantrum (Bernanke) (2013)",
-          "quality_score_pre_wisdom": 55,
+          "quality_score_pre_wisdom": 58,
           "alpha_quality": null,
           "alpha_pattern": null,
           "alpha_rules": null,
           "insider_signal": null,
           "insider_reason": null,
-          "spike_theme_reason": null
+          "spike_theme_reason": "Spike theme \"tesla\" ×9 (3 mentions/24h)"
         },
         {
           "asset": "SAP",
@@ -7617,9 +7597,14 @@
           "stacked_count": null,
           "stacked_patterns": null,
           "news_context": {
-            "count": 1,
-            "risk": "normal",
+            "count": 2,
+            "risk": "caution",
             "items": [
+              {
+                "title": "Berkshire beats S&amp;P 500 in 2026 by biggest margin in four years",
+                "time": "2027-01-02T16:18:39.000Z",
+                "source": "CNBC"
+              },
               {
                 "title": "Can the S&amp;P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading",
                 "time": "2026-12-31T16:37:42.000Z",
@@ -16881,17 +16866,7 @@
           "stacked": false,
           "stacked_count": null,
           "stacked_patterns": null,
-          "news_context": {
-            "count": 1,
-            "risk": "normal",
-            "items": [
-              {
-                "title": "Is Wall Street too bullish for 2027?",
-                "time": "2026-12-26T16:21:21.000Z",
-                "source": "Yahoo Finance"
-              }
-            ]
-          },
+          "news_context": null,
           "wisdom_adjustment": 4,
           "wisdom_note": "Scalp les overreactions rapides",
           "historical_analog": "Tapering tantrum (Bernanke) (2013)",
@@ -20793,45 +20768,15 @@
       "cls": "bear"
     },
     {
-      "label": "BTC",
-      "kind": "crypto",
-      "price": 46968.6078341562,
-      "change": "-0.79",
-      "rsi": "50",
-      "maCross": "bear",
-      "macdHist": "569.29",
-      "boll": "45%",
-      "adx": "0",
-      "atr": "2.4%",
-      "verdict": "Plutôt baissier",
-      "score": 37,
-      "cls": "bear"
-    },
-    {
-      "label": "ETH",
-      "kind": "crypto",
-      "price": 1527.767456997522,
-      "change": "-1.39",
-      "rsi": "46",
-      "maCross": "bear",
-      "macdHist": "12.33",
-      "boll": "52%",
-      "adx": "9",
-      "atr": "1.9%",
-      "verdict": "Plutôt haussier",
-      "score": 63,
-      "cls": "bull"
-    },
-    {
       "label": "SOL",
       "kind": "crypto",
-      "price": 57.46378092210571,
-      "change": "-1.94",
-      "rsi": "40",
+      "price": 57.74933321470342,
+      "change": "-1.46",
+      "rsi": "41",
       "maCross": "bear",
-      "macdHist": "0.45",
-      "boll": "35%",
-      "adx": "19",
+      "macdHist": "0.47",
+      "boll": "38%",
+      "adx": "17",
       "atr": "1.8%",
       "verdict": "Baissier fort",
       "score": 24,
@@ -20840,42 +20785,27 @@
     {
       "label": "BNB",
       "kind": "crypto",
-      "price": 447.8885713209858,
-      "change": "-0.34",
-      "rsi": "46",
+      "price": 449.88849639000745,
+      "change": "0.10",
+      "rsi": "48",
       "maCross": "bear",
-      "macdHist": "4.37",
-      "boll": "42%",
-      "adx": "7",
+      "macdHist": "4.49",
+      "boll": "46%",
+      "adx": "5",
       "atr": "1.4%",
       "verdict": "Plutôt baissier",
-      "score": 31,
-      "cls": "bear"
-    },
-    {
-      "label": "ADA",
-      "kind": "crypto",
-      "price": 0.11804435146363458,
-      "change": "-3.58",
-      "rsi": "30",
-      "maCross": "bear",
-      "macdHist": "0.00",
-      "boll": "8%",
-      "adx": "39",
-      "atr": "2.4%",
-      "verdict": "Plutôt baissier",
-      "score": 33,
+      "score": 37,
       "cls": "bear"
     },
     {
       "label": "DOGE",
       "kind": "crypto",
-      "price": 0.04377980542190854,
-      "change": "-0.43",
+      "price": 0.04384273908111715,
+      "change": "-0.29",
       "rsi": "30",
       "maCross": "bear",
       "macdHist": "-0.00",
-      "boll": "11%",
+      "boll": "12%",
       "adx": "40",
       "atr": "2.6%",
       "verdict": "Baissier fort",
@@ -20883,78 +20813,93 @@
       "cls": "bear"
     },
     {
-      "label": "TRX",
+      "label": "LINK",
       "kind": "crypto",
-      "price": 0.283330074260466,
-      "change": "-0.60",
-      "rsi": "50",
+      "price": 7.08120688849557,
+      "change": "-1.78",
+      "rsi": "31",
       "maCross": "bear",
-      "macdHist": "0.00",
-      "boll": "52%",
-      "adx": "1",
-      "atr": "0.6%",
-      "verdict": "Indécis",
-      "score": 49,
-      "cls": "neutral"
+      "macdHist": "-0.00",
+      "boll": "17%",
+      "adx": "39",
+      "atr": "2.1%",
+      "verdict": "Baissier fort",
+      "score": 0,
+      "cls": "bear"
     },
     {
-      "label": "UNI",
+      "label": "LTC",
       "kind": "crypto",
-      "price": 4.458469211324257,
-      "change": "-4.19",
-      "rsi": "47",
-      "maCross": "bear",
-      "macdHist": "0.06",
-      "boll": "56%",
-      "adx": "6",
-      "atr": "2.6%",
-      "verdict": "Plutôt haussier",
-      "score": 69,
-      "cls": "bull"
+      "price": 39.5743232163576,
+      "change": "0.93",
+      "rsi": "26",
+      "maCross": "bull",
+      "macdHist": "-0.17",
+      "boll": "20%",
+      "adx": "48",
+      "atr": "1.6%",
+      "verdict": "Plutôt baissier",
+      "score": 37,
+      "cls": "bear"
     },
     {
       "label": "XLM",
       "kind": "crypto",
-      "price": 0.1028115888528141,
-      "change": "-1.54",
+      "price": 0.10265926674697164,
+      "change": "-1.69",
       "rsi": "25",
       "maCross": "bear",
       "macdHist": "-0.00",
       "boll": "-4%",
-      "adx": "50",
+      "adx": "51",
       "atr": "2.5%",
       "verdict": "Baissier fort",
       "score": 30,
       "cls": "bear"
     },
     {
-      "label": "NEAR",
+      "label": "SHIB",
       "kind": "crypto",
-      "price": 2.454782673661155,
-      "change": "-5.17",
-      "rsi": "51",
+      "price": 0.0000029194146882471577,
+      "change": "-0.51",
+      "rsi": "24",
       "maCross": "bear",
-      "macdHist": "0.07",
-      "boll": "79%",
-      "adx": "3",
-      "atr": "3.1%",
-      "verdict": "Plutôt haussier",
-      "score": 69,
-      "cls": "bull"
+      "macdHist": "-0.00",
+      "boll": "-1%",
+      "adx": "52",
+      "atr": "1.7%",
+      "verdict": "Baissier fort",
+      "score": 30,
+      "cls": "bear"
     },
     {
-      "label": "BCH",
+      "label": "OP",
       "kind": "crypto",
-      "price": 177.24330852864776,
-      "change": "-1.67",
-      "rsi": "43",
+      "price": 0.06052854350265138,
+      "change": "-1.68",
+      "rsi": "45",
       "maCross": "bear",
-      "macdHist": "0.78",
-      "boll": "15%",
-      "adx": "15",
-      "atr": "1.9%",
+      "macdHist": "0.00",
+      "boll": "26%",
+      "adx": "11",
+      "atr": "3.3%",
       "verdict": "Baissier fort",
       "score": 24,
+      "cls": "bear"
+    },
+    {
+      "label": "INJ",
+      "kind": "crypto",
+      "price": 4.520059565592853,
+      "change": "-5.86",
+      "rsi": "33",
+      "maCross": "bear",
+      "macdHist": "0.02",
+      "boll": "-2%",
+      "adx": "35",
+      "atr": "2.9%",
+      "verdict": "Plutôt baissier",
+      "score": 33,
       "cls": "bear"
     },
     {
@@ -27053,17 +26998,7 @@
         29,
         28.73
       ],
-      "news_context": {
-        "count": 1,
-        "risk": "normal",
-        "items": [
-          {
-            "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
-            "time": "2026-12-26T15:46:22.000Z",
-            "source": "Investing.com"
-          }
-        ]
-      },
+      "news_context": null,
       "wisdom_adjustment": 0,
       "historical_analog": null
     },
@@ -27983,7 +27918,7 @@
   ],
   "news_summary": {
     "window_news": 400,
-    "matched_assets": 50
+    "matched_assets": 47
   },
   "macro": {
     "vix": 17.69,
@@ -27993,7 +27928,7 @@
     "cross_asset": {
       "sp500_change": -0.8979147159510533,
       "nasdaq_change": -0.9569434295702589,
-      "btc_change": -0.7901444828475781,
+      "btc_change": null,
       "risk_off": false,
       "tech_risk_off": false,
       "crypto_dump": false,
@@ -28005,7 +27940,7 @@
     "current_state": {
       "vix": 17.69,
       "yield_curve": null,
-      "btc_30d_change": 3.534691838312245,
+      "btc_30d_change": null,
       "sp500_30d_change": -0.7922303619877705,
       "dominant_sectors": [
         "XLV",
@@ -28013,26 +27948,26 @@
         "IBB"
       ],
       "dominant_news_themes": [
-        "fed",
         "war",
+        "fed",
         "tech"
       ],
       "special_flags": []
     },
     "dominant_themes": [
-      "fed",
       "war",
+      "fed",
       "tech"
     ],
     "theme_counts": {
-      "fed": 103,
-      "war": 102,
-      "oil": 39,
-      "geopolitical": 52,
-      "crypto": 29,
-      "tech": 81,
-      "earnings": 25,
-      "credit": 18
+      "war": 109,
+      "geopolitical": 54,
+      "oil": 41,
+      "earnings": 28,
+      "crypto": 30,
+      "fed": 106,
+      "credit": 17,
+      "tech": 82
     },
     "top_sectors_60d": [
       "XLV",
@@ -28067,7 +28002,7 @@
         "name": "Bull post-COVID (meme stocks + retail)",
         "date": "2021-01-27",
         "category": "bull-run",
-        "similarity": 34,
+        "similarity": 40,
         "lesson": "Easy money + retail euphoria = parabolic 12 mois mais top brutal, garder trailing stops 5-8 ATR.",
         "market_response": {
           "duration_days": 365,
@@ -28090,7 +28025,7 @@
         "name": "Rally IA + Halving BTC",
         "date": "2024-03-08",
         "category": "bull-run",
-        "similarity": 34,
+        "similarity": 40,
         "lesson": "Narrative IA + halving BTC + Fed pause = bull 6-12 mois, momentum porte mais reversion brutale possible.",
         "market_response": {
           "duration_days": 240,
@@ -28162,9 +28097,9 @@
     },
     "tech_events_upcoming": [],
     "enriched_themes": {
-      "ev_battery": 52,
+      "ev_battery": 54,
       "ai_breakthrough": 4,
-      "crypto_hack": 7,
+      "crypto_hack": 6,
       "rate_pivot": 1,
       "semicon_supply": 1,
       "recession": 2
@@ -28173,9 +28108,9 @@
     "geo_risk": {
       "index": 100,
       "level": "extreme",
-      "war": 102,
-      "credit": 18,
-      "geopol": 52
+      "war": 109,
+      "credit": 17,
+      "geopol": 54
     },
     "earnings_top_beats": [],
     "insider_top_buys": [],
@@ -28423,31 +28358,11 @@
       "score": 36
     },
     {
-      "label": "BTC",
-      "kind": "crypto",
-      "rsi": 50,
-      "change": -0.79,
-      "adx": null,
-      "verdict": "Plutôt baissier",
-      "cls": "bear",
-      "score": 37
-    },
-    {
-      "label": "ETH",
-      "kind": "crypto",
-      "rsi": 46,
-      "change": -1.39,
-      "adx": 9,
-      "verdict": "Plutôt haussier",
-      "cls": "bull",
-      "score": 63
-    },
-    {
       "label": "SOL",
       "kind": "crypto",
-      "rsi": 40,
-      "change": -1.94,
-      "adx": 19,
+      "rsi": 41,
+      "change": -1.46,
+      "adx": 17,
       "verdict": "Baissier fort",
       "cls": "bear",
       "score": 24
@@ -28455,82 +28370,82 @@
     {
       "label": "BNB",
       "kind": "crypto",
-      "rsi": 46,
-      "change": -0.34,
-      "adx": 7,
+      "rsi": 48,
+      "change": 0.1,
+      "adx": 5,
       "verdict": "Plutôt baissier",
       "cls": "bear",
-      "score": 31
-    },
-    {
-      "label": "ADA",
-      "kind": "crypto",
-      "rsi": 30,
-      "change": -3.58,
-      "adx": 39,
-      "verdict": "Plutôt baissier",
-      "cls": "bear",
-      "score": 33
+      "score": 37
     },
     {
       "label": "DOGE",
       "kind": "crypto",
       "rsi": 30,
-      "change": -0.43,
+      "change": -0.29,
       "adx": 40,
       "verdict": "Baissier fort",
       "cls": "bear",
       "score": 13
     },
     {
-      "label": "TRX",
+      "label": "LINK",
       "kind": "crypto",
-      "rsi": 50,
-      "change": -0.6,
-      "adx": 1,
-      "verdict": "Indécis",
-      "cls": "neutral",
-      "score": 49
+      "rsi": 31,
+      "change": -1.78,
+      "adx": 39,
+      "verdict": "Baissier fort",
+      "cls": "bear",
+      "score": 0
     },
     {
-      "label": "UNI",
+      "label": "LTC",
       "kind": "crypto",
-      "rsi": 47,
-      "change": -4.19,
-      "adx": 6,
-      "verdict": "Plutôt haussier",
-      "cls": "bull",
-      "score": 69
+      "rsi": 26,
+      "change": 0.93,
+      "adx": 48,
+      "verdict": "Plutôt baissier",
+      "cls": "bear",
+      "score": 37
     },
     {
       "label": "XLM",
       "kind": "crypto",
       "rsi": 25,
-      "change": -1.54,
-      "adx": 50,
+      "change": -1.69,
+      "adx": 51,
       "verdict": "Baissier fort",
       "cls": "bear",
       "score": 30
     },
     {
-      "label": "NEAR",
+      "label": "SHIB",
       "kind": "crypto",
-      "rsi": 51,
-      "change": -5.17,
-      "adx": 3,
-      "verdict": "Plutôt haussier",
-      "cls": "bull",
-      "score": 69
+      "rsi": 24,
+      "change": -0.51,
+      "adx": 52,
+      "verdict": "Baissier fort",
+      "cls": "bear",
+      "score": 30
     },
     {
-      "label": "BCH",
+      "label": "OP",
       "kind": "crypto",
-      "rsi": 43,
-      "change": -1.67,
-      "adx": 15,
+      "rsi": 45,
+      "change": -1.68,
+      "adx": 11,
       "verdict": "Baissier fort",
       "cls": "bear",
       "score": 24
+    },
+    {
+      "label": "INJ",
+      "kind": "crypto",
+      "rsi": 33,
+      "change": -5.86,
+      "adx": 35,
+      "verdict": "Plutôt baissier",
+      "cls": "bear",
+      "score": 33
     },
     {
       "label": "Apple",
