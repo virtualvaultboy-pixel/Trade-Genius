@@ -39,7 +39,7 @@
       "closed_at": null,
       "pnl_eur": null,
       "current_price": 100.78,
-      "age_days": 14
+      "age_days": 15
     },
     {
       "id": "pos-1798081365062-sb3a",
@@ -72,7 +72,7 @@
       "closed_at": null,
       "pnl_eur": null,
       "current_price": 152.53,
-      "age_days": 6
+      "age_days": 7
     },
     {
       "id": "pos-1798774667385-4hvx",
@@ -103,7 +103,9 @@
       "status": "open",
       "touched_tp1": false,
       "closed_at": null,
-      "pnl_eur": null
+      "pnl_eur": null,
+      "current_price": 2.697,
+      "age_days": 1
     }
   ],
   "closed_trades": [
@@ -5592,7 +5594,14 @@
       "equity": 972.71,
       "cash": 744.4,
       "positions_count": 3
+    },
+    {
+      "date": "2027-01-02",
+      "cycle": 156,
+      "equity": 972.71,
+      "cash": 744.4,
+      "positions_count": 3
     }
   ],
-  "last_cycle": "2027-01-01"
+  "last_cycle": "2027-01-02"
 }
