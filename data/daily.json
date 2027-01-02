@@ -1,15 +1,15 @@
 {
-  "generated": "2027-01-01T02:33:07.159Z",
-  "date": "2027-01-01",
-  "title": "Rapport du 1 janvier 2027",
+  "generated": "2027-01-02T02:31:13.363Z",
+  "date": "2027-01-02",
+  "title": "Rapport du 2 janvier 2027",
   "summary": "Séance largement négative — tous les actifs majeurs reculent.",
   "highlights": [
     "S&P 500 -0.90% · ↘ légère baisse",
     "Nasdaq -0.96% · ↘ légère baisse",
-    "CAC 40 -0.22% · → stable",
+    "CAC 40 -0.32% · ↘ légère baisse",
     "Dow -0.88% · ↘ légère baisse",
-    "BTC -0.29% · → stable",
-    "ETH -0.57% · ↘ légère baisse"
+    "BTC -0.28% · → stable",
+    "ETH -0.27% · → stable"
   ],
   "items": [
     {
@@ -39,10 +39,10 @@
       "symbol": "CAC 40",
       "name": "CAC 40",
       "price": 8377.92,
-      "change": -0.21640840067386194,
-      "rsi": 51.9,
-      "verdict": "flat",
-      "verdictLabel": "→ stable",
+      "change": -0.3223049869114045,
+      "rsi": 58.6,
+      "verdict": "bear-soft",
+      "verdictLabel": "↘ légère baisse",
       "currency": "EUR"
     },
     {
@@ -60,9 +60,9 @@
       "kind": "crypto",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 49188.68320420095,
-      "change": -0.2875699024196338,
-      "rsi": 61.7,
+      "price": 47210.552767011235,
+      "change": -0.27909416778587864,
+      "rsi": 50.5,
       "verdict": "flat",
       "verdictLabel": "→ stable",
       "currency": "USD"
@@ -71,11 +71,11 @@
       "kind": "crypto",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1588.734689148049,
-      "change": -0.565514414911337,
-      "rsi": 59.4,
-      "verdict": "bear-soft",
-      "verdictLabel": "↘ légère baisse",
+      "price": 1545.0816199930273,
+      "change": -0.27348546147906727,
+      "rsi": 47.7,
+      "verdict": "flat",
+      "verdictLabel": "→ stable",
       "currency": "USD"
     }
   ]
